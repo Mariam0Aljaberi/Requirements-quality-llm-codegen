@@ -1,0 +1,31 @@
+```python
+def is_multiply_prime(a):
+    # ASSUMPTION: For a <= 1, return False as per requirement.
+    # ASSUMPTION: "Exactly three prime numbers counted with multiplicity" means a = p * q * r, where p, q, r are primes (possibly equal).
+    # ASSUMPTION: a < 100 as per requirement.
+    if a <= 1:
+        return False
+
+    # Helper function to generate primes up to n using Sieve of Eratosthenes
+    def primes_up_to(n):
+        sieve = [True] * (n+1)
+        sieve[0:2] = [False, False]
+        for i in range(2, int(n**0.5)+1):
+            if sieve[i]:
+                for j in range(i*i, n+1, i):
+                    sieve[j] = False
+        return [i for i, is_prime in enumerate(sieve) if is_prime]
+
+    primes = primes_up_to(a)
+
+    # Try all combinations of three primes (with multiplicity)
+    for i in range(len(primes)):
+        for j in range(i, len(primes)):
+            for k in range(j, len(primes)):
+                product = primes[i] * primes[j] * primes[k]
+                if product == a:
+                    return True
+                if product > a:
+                    break  # No need to check further as primes are increasing
+    return False
+```

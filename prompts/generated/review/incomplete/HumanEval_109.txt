@@ -1,0 +1,11 @@
+You are a requirements engineer. Review the software requirement below before it is given to a code generator. Check it against these quality characteristics from ISO/IEC/IEEE 29148: unambiguous, complete, consistent, singular, verifiable.
+
+Function signature:
+def move_one_ball(arr):
+
+Requirement:
+The function takes a list arr of distinct integers. The function shall return True if arr can be made sorted in non-decreasing order by applying the allowed operation zero or more times, and False otherwise. If arr is empty, it shall return True.
+
+1. List every defect you find. For each defect give: the characteristic it violates, the exact phrase, and why it is a problem.
+2. Propose a rewritten requirement that fixes the defects. Where information is missing, choose the most likely intended behaviour and mark each such choice with [ASSUMED].
+Do not write any code.

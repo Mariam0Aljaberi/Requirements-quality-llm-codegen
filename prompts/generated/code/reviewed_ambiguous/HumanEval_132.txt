@@ -1,0 +1,13 @@
+You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string consisting only of '[' and ']'. It shall return True if the string contains at least one nested bracket pair, meaning one bracket pair is entirely inside another pair, as in [[]]. A string such as [] or [][] shall return False. An empty string, a string with no complete pair, and an unbalanced string shall return False. The function shall not raise an exception for an unbalanced string.
+
+Function signature:
+def is_nested(string):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with "# ASSUMPTION:" at the top of the function body.
+- Do not include tests or example usage.

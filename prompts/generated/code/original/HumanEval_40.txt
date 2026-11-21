@@ -1,0 +1,13 @@
+You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+triples_sum_to_zero takes a list of integers as an input. it returns True if there are three distinct elements in the list that sum to zero, and False otherwise.
+
+Function signature:
+def triples_sum_to_zero(l: list):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with "# ASSUMPTION:" at the top of the function body.
+- Do not include tests or example usage.

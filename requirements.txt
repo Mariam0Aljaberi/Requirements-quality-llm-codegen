@@ -1,0 +1,7 @@
+# Versions used for the run recorded in README.md (Python 3.11).
+evalplus==0.3.1
+pandas==3.1.1
+scipy==1.17.1
+matplotlib==3.11.1
+tabulate==0.10.0
+openai==3.51.0

@@ -1,0 +1,13 @@
+You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes an N by N grid, N >= 2, containing each integer from 1 to N*N exactly once, and a positive integer k. A path of length k is a sequence of k cells. Cells may be visited more than once and the path may start at any cell. Each next cell shares an edge with the previous cell: up, down, left, or right. Diagonal moves are not allowed. The path cannot leave the grid. Paths are compared by their lists of cell values in visit order, using lexicographic order. The function shall return the list of values of the lexicographically smallest path of length k. The answer is guaranteed to be unique.
+
+Function signature:
+def minPath(grid, k):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with "# ASSUMPTION:" at the top of the function body.
+- Do not include tests or example usage.

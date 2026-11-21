@@ -1,0 +1,7 @@
+```python
+def hex_key(num):
+    # ASSUMPTION: Input is always a valid hexadecimal string with uppercase letters or empty.
+    # ASSUMPTION: Only digits 2,3,5,7,B,D count as prime hexadecimal digits.
+    prime_hex_digits = {'2', '3', '5', '7', 'B', 'D'}
+    return sum(1 for ch in num if ch in prime_hex_digits)
+```

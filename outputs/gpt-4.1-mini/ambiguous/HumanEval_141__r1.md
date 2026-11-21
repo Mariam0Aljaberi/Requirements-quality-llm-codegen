@@ -1,0 +1,27 @@
+```python
+def file_name_check(file_name):
+    # ASSUMPTION: "valid extension" means the part after the dot consists only of alphabetic letters (including accented letters) and is non-empty.
+    # ASSUMPTION: The check for alphabetic letters uses str.isalpha(), which supports accented letters.
+    # ASSUMPTION: The file_name is a non-empty string.
+    
+    # Condition (2): exactly one dot '.'
+    if file_name.count('.') != 1:
+        return 'No'
+    
+    before_dot, after_dot = file_name.split('.', 1)
+    
+    # Condition (3): before the dot is not empty and its first character is an alphabetic letter (including accented)
+    if not before_dot or not before_dot[0].isalpha():
+        return 'No'
+    
+    # Condition (4): after the dot is a valid extension (non-empty and all alphabetic letters)
+    if not after_dot or not after_dot.isalpha():
+        return 'No'
+    
+    # Condition (1): file_name contains at most three digit characters '0'-'9'
+    digit_count = sum(c.isdigit() for c in file_name)
+    if digit_count > 3:
+        return 'No'
+    
+    return 'Yes'
+```

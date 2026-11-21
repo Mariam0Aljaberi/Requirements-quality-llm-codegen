@@ -1,0 +1,5 @@
+model,defect,pass@1_high,pass@1_defective,pass@1_reviewed,recovery_ratio
+gpt-4.1,ambiguous,97.8,40.0,53.3,0.23
+gpt-4.1,incomplete,97.8,15.6,46.7,0.38
+gpt-4.1-mini,ambiguous,97.8,44.4,53.3,0.17
+gpt-4.1-mini,incomplete,97.8,20.0,46.7,0.34

@@ -1,0 +1,17 @@
+You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+In this task, you will be given a string that represents a number of apples and oranges 
+that are distributed in a basket of fruit this basket contains 
+apples, oranges, and mango fruits. Given the string that represents the total number of 
+the oranges and apples and an integer that represent the total number of the fruits 
+in the basket return the number of the mango fruits in the basket.
+
+Function signature:
+def fruit_distribution(s,n):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with "# ASSUMPTION:" at the top of the function body.
+- Do not include tests or example usage.

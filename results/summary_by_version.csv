@@ -1,0 +1,13 @@
+model,version,n_tasks,pass_at_1,test_pass_rate,assumption_rate,assumptions_per_answer,no_code_rate,runnable_incorrect_rate
+gpt-4.1,high,15,97.8,97.8,100.0,3.71,0.0,0.0
+gpt-4.1,original,15,93.3,99.7,100.0,4.04,0.0,6.7
+gpt-4.1,ambiguous,15,40.0,65.9,100.0,3.51,0.0,60.0
+gpt-4.1,incomplete,15,15.6,42.1,100.0,3.89,0.0,84.1
+gpt-4.1,reviewed_ambiguous,15,53.3,79.9,100.0,4.51,0.0,46.7
+gpt-4.1,reviewed_incomplete,15,46.7,67.2,100.0,3.91,0.0,53.3
+gpt-4.1-mini,high,15,97.8,97.8,100.0,3.24,0.0,2.2
+gpt-4.1-mini,original,15,91.1,97.6,100.0,3.02,0.0,8.9
+gpt-4.1-mini,ambiguous,15,44.4,66.9,100.0,3.42,0.0,55.6
+gpt-4.1-mini,incomplete,15,20.0,48.7,100.0,3.42,0.0,80.0
+gpt-4.1-mini,reviewed_ambiguous,15,53.3,79.6,100.0,3.91,0.0,46.7
+gpt-4.1-mini,reviewed_incomplete,15,46.7,67.2,100.0,3.4,0.0,53.3

@@ -1,0 +1,11 @@
+You are a requirements engineer. Review the software requirement below before it is given to a code generator. Check it against these quality characteristics from ISO/IEC/IEEE 29148: unambiguous, complete, consistent, singular, verifiable.
+
+Function signature:
+def sort_array(array):
+
+Requirement:
+The function takes a list of non-negative integers. It shall return a new list containing the same elements, sorted in ascending order if the sum of the edge values of the input list is odd, and in descending order if that sum is even. For an empty list it shall return an empty list. The input list shall not be modified.
+
+1. List every defect you find. For each defect give: the characteristic it violates, the exact phrase, and why it is a problem.
+2. Propose a rewritten requirement that fixes the defects. Where information is missing, choose the most likely intended behaviour and mark each such choice with [ASSUMED].
+Do not write any code.

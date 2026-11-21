@@ -1,0 +1,13 @@
+You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string message of English letters and spaces. It shall return a new string made in two steps. First, swap the case of every letter. Second, replace every vowel a, e, i, o, or u, in the case produced by the first step, with the letter two places later in the alphabet, so a becomes c and u becomes w, and the same shift applies to uppercase vowels. y is not a vowel. Spaces are unchanged. A character that is not an English letter or a space is unchanged.
+
+Function signature:
+def encode(message):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with "# ASSUMPTION:" at the top of the function body.
+- Do not include tests or example usage.

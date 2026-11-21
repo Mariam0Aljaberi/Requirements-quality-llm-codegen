@@ -1,0 +1,11 @@
+You are a requirements engineer. Review the software requirement below before it is given to a code generator. Check it against these quality characteristics from ISO/IEC/IEEE 29148: unambiguous, complete, consistent, singular, verifiable.
+
+Function signature:
+def by_length(arr):
+
+Requirement:
+The function takes a list of integers arr. It shall ignore every element that is less than 1 or greater than 9. The remaining elements, including duplicates, shall be put in reverse order, and each shall be replaced by its English name with a capital first letter: "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine". It shall return the resulting list of strings. If no element remains, it shall return an empty list.
+
+1. List every defect you find. For each defect give: the characteristic it violates, the exact phrase, and why it is a problem.
+2. Propose a rewritten requirement that fixes the defects. Where information is missing, choose the most likely intended behaviour and mark each such choice with [ASSUMED].
+Do not write any code.

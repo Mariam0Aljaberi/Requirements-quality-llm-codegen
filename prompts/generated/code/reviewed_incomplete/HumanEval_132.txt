@@ -1,0 +1,13 @@
+You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string consisting only of '[' and ']'. It shall return True if and only if some contiguous substring is a non-empty correctly balanced bracket sequence. In a balanced sequence, every prefix has at least as many '[' as ']', and the whole substring has an equal number of each. Otherwise, including when the string is empty, it shall return False.
+
+Function signature:
+def is_nested(string):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with "# ASSUMPTION:" at the top of the function body.
+- Do not include tests or example usage.

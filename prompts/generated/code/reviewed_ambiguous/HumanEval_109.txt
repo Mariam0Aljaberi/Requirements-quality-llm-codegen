@@ -1,0 +1,13 @@
+You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a list arr of distinct integers. It shall return True if the list is empty or if some rotation makes it non-decreasing. A rotation moves a prefix of the list to the end, once, and includes the rotation that moves nothing. Otherwise it shall return False.
+
+Function signature:
+def move_one_ball(arr):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with "# ASSUMPTION:" at the top of the function body.
+- Do not include tests or example usage.

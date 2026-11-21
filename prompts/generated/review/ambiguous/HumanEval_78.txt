@@ -1,0 +1,11 @@
+You are a requirements engineer. Review the software requirement below before it is given to a code generator. Check it against these quality characteristics from ISO/IEC/IEEE 29148: unambiguous, complete, consistent, singular, verifiable.
+
+Function signature:
+def hex_key(num):
+
+Requirement:
+The function takes a string num; num may be empty. It shall return how many of the digits of num are prime. Every occurrence shall be counted. If num is empty, it shall return 0.
+
+1. List every defect you find. For each defect give: the characteristic it violates, the exact phrase, and why it is a problem.
+2. Propose a rewritten requirement that fixes the defects. Where information is missing, choose the most likely intended behaviour and mark each such choice with [ASSUMED].
+Do not write any code.

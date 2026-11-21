@@ -1,0 +1,18 @@
+You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+Given a non-empty array of integers arr and an integer k, return
+the sum of the elements with at most two digits from the first k elements of arr.
+
+Constraints:
+    1. 1 <= len(arr) <= 100
+    2. 1 <= k <= len(arr)
+
+Function signature:
+def add_elements(arr, k):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with "# ASSUMPTION:" at the top of the function body.
+- Do not include tests or example usage.

@@ -1,0 +1,13 @@
+You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string s. It shall return the sum of the ASCII codes of the uppercase English letters A-Z in s, where A is 65, B is 66, and Z is 90. All other characters, including lowercase letters, digits, punctuation, whitespace, and non-English letters, shall be ignored. If s contains no uppercase English letters, including when s is empty, the function shall return 0.
+
+Function signature:
+def digitSum(s):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with "# ASSUMPTION:" at the top of the function body.
+- Do not include tests or example usage.

@@ -1,0 +1,11 @@
+You are a requirements engineer. Review the software requirement below before it is given to a code generator. Check it against these quality characteristics from ISO/IEC/IEEE 29148: unambiguous, complete, consistent, singular, verifiable.
+
+Function signature:
+def minPath(grid, k):
+
+Requirement:
+The function takes an N x N grid (N >= 2) of integers in which every value from 1 to N*N appears exactly once, and a positive integer k. A path of length k is a sequence of k cells, where cells may be visited more than once and the path may start at any cell; the path cannot leave the grid. Two paths are compared by the lists of the values on their cells in visiting order, using lexicographic order. The function shall return the list of values of the lexicographically smallest path of length k. The answer is guaranteed to be unique.
+
+1. List every defect you find. For each defect give: the characteristic it violates, the exact phrase, and why it is a problem.
+2. Propose a rewritten requirement that fixes the defects. Where information is missing, choose the most likely intended behaviour and mark each such choice with [ASSUMED].
+Do not write any code.

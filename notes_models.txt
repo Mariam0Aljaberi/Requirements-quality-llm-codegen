@@ -1,0 +1,13 @@
+Recorded run
+Date: 21 November 2026
+Access: OpenAI API, chat.completions
+Temperature: 0.0 (both models accepted it; --no-temperature was not used)
+
+MODEL_A: gpt-4.1
+MODEL_B: gpt-4.1-mini
+AI reviewer: gpt-4.1
+
+Same family, aliases without a dated snapshot.
+Names containing audio, realtime, image, tts, or a date were not used.
+
+Human reviewer recorded in data/review_log.csv: Mariam ALJ

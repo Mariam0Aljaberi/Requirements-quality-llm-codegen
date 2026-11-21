@@ -1,0 +1,11 @@
+You are a requirements engineer. Review the software requirement below before it is given to a code generator. Check it against these quality characteristics from ISO/IEC/IEEE 29148: unambiguous, complete, consistent, singular, verifiable.
+
+Function signature:
+def add_elements(arr, k):
+
+Requirement:
+The function takes a non-empty list of integers arr and an integer k with 1 <= k <= len(arr). Considering only the first k elements of arr, it shall return the sum of the small elements. If no element qualifies, it shall return 0.
+
+1. List every defect you find. For each defect give: the characteristic it violates, the exact phrase, and why it is a problem.
+2. Propose a rewritten requirement that fixes the defects. Where information is missing, choose the most likely intended behaviour and mark each such choice with [ASSUMED].
+Do not write any code.

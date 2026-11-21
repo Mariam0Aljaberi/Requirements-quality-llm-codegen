@@ -1,0 +1,11 @@
+You are a requirements engineer. Review the software requirement below before it is given to a code generator. Check it against these quality characteristics from ISO/IEC/IEEE 29148: unambiguous, complete, consistent, singular, verifiable.
+
+Function signature:
+def sorted_list_sum(lst):
+
+Requirement:
+The function takes a list of strings lst, which may contain duplicates and strings of different lengths. It shall return the strings, keeping duplicates, sorted first by length in ascending order and, for strings of equal length, in alphabetical order.
+
+1. List every defect you find. For each defect give: the characteristic it violates, the exact phrase, and why it is a problem.
+2. Propose a rewritten requirement that fixes the defects. Where information is missing, choose the most likely intended behaviour and mark each such choice with [ASSUMED].
+Do not write any code.

@@ -1,0 +1,13 @@
+You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes two strings s and c. It shall remove from s every occurrence of every character that appears in c. The match is case-sensitive, and the remaining characters stay in their original order. If c is empty, s is unchanged. It shall return a tuple (result, is_palindrome), where result is the remaining string and is_palindrome is True when result reads the same forwards and backwards. An empty result is a palindrome.
+
+Function signature:
+def reverse_delete(s,c):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with "# ASSUMPTION:" at the top of the function body.
+- Do not include tests or example usage.

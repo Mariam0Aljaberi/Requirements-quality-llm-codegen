@@ -1,0 +1,1352 @@
+task_id,version,file,prompt
+HumanEval/40,high,prompts\generated\code\high\HumanEval_40.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a list of integers l. It shall return True if there exist three elements of l at three different positions (indices) whose sum is exactly 0; the values of these three elements may be equal. Otherwise it shall return False. If l has fewer than three elements, it shall return False.
+
+Function signature:
+def triples_sum_to_zero(l: list):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/40,original,prompts\generated\code\original\HumanEval_40.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+triples_sum_to_zero takes a list of integers as an input. it returns True if there are three distinct elements in the list that sum to zero, and False otherwise.
+
+Function signature:
+def triples_sum_to_zero(l: list):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/40,ambiguous,prompts\generated\code\ambiguous\HumanEval_40.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a list of integers l. It shall return True if l contains three distinct elements whose sum is exactly 0. Otherwise it shall return False. If l has fewer than three elements, it shall return False.
+
+Function signature:
+def triples_sum_to_zero(l: list):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/40,incomplete,prompts\generated\code\incomplete\HumanEval_40.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a list of integers l. It shall return True if there exist elements of l at different positions (indices) whose sum is exactly 0; the values of these elements may be equal. Otherwise it shall return False. If l has fewer than three elements, it shall return False.
+
+Function signature:
+def triples_sum_to_zero(l: list):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/40,reviewed_ambiguous,prompts\generated\code\reviewed_ambiguous\HumanEval_40.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a list of integers l. If l contains fewer than three elements, the function shall return False. The function shall return True if there exist three elements at different indices whose values are all different from each other and whose values sum to exactly 0. Otherwise the function shall return False. Repeated copies of one value, such as 0, 0 and 0, shall not count as three distinct elements.
+
+Function signature:
+def triples_sum_to_zero(l: list):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/40,reviewed_incomplete,prompts\generated\code\reviewed_incomplete\HumanEval_40.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a list of integers l. If l contains fewer than three elements, the function shall return False. If l contains at least three elements, the function shall return True when two elements at different indices sum to exactly 0. The two values may be equal. Otherwise the function shall return False.
+
+Function signature:
+def triples_sum_to_zero(l: list):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/66,high,prompts\generated\code\high\HumanEval_66.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string s. It shall return the sum of the ASCII codes of the uppercase letters A-Z in s. All other characters shall be ignored. If s contains no uppercase letters, including when s is empty, it shall return 0.
+
+Function signature:
+def digitSum(s):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/66,original,prompts\generated\code\original\HumanEval_66.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+Task
+Write a function that takes a string as input and returns the sum of the upper characters only' ASCII codes.
+
+Function signature:
+def digitSum(s):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/66,ambiguous,prompts\generated\code\ambiguous\HumanEval_66.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string s. It shall return the sum of the values of the uppercase letters A-Z in s. All other characters shall be ignored. If s contains no uppercase letters, including when s is empty, it shall return 0.
+
+Function signature:
+def digitSum(s):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/66,incomplete,prompts\generated\code\incomplete\HumanEval_66.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string s. It shall return the sum of the ASCII codes of the characters in s. If s is empty, it shall return 0.
+
+Function signature:
+def digitSum(s):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/66,reviewed_ambiguous,prompts\generated\code\reviewed_ambiguous\HumanEval_66.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string s. It shall return the sum of the ASCII codes of the uppercase English letters A-Z in s, where A is 65, B is 66, and Z is 90. All other characters, including lowercase letters, digits, punctuation, whitespace, and non-English letters, shall be ignored. If s contains no uppercase English letters, including when s is empty, the function shall return 0.
+
+Function signature:
+def digitSum(s):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/66,reviewed_incomplete,prompts\generated\code\reviewed_incomplete\HumanEval_66.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string s. It shall return the sum of the ASCII codes of the uppercase English letters A-Z in s, where A is 65, B is 66, and Z is 90. Every other character, including lowercase letters, digits, punctuation, and whitespace, shall contribute 0 to the sum. If s is empty or contains no uppercase letters, the function shall return 0.
+
+Function signature:
+def digitSum(s):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/67,high,prompts\generated\code\high\HumanEval_67.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string s of the exact form '<a> apples and <b> oranges', where <a> and <b> are non-negative integers, and an integer n that is the total number of fruits in a basket containing only apples, oranges and mangoes. It shall return the number of mangoes in the basket, i.e. n minus a minus b. Inputs are guaranteed to make this result non-negative.
+
+Function signature:
+def fruit_distribution(s,n):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/67,original,prompts\generated\code\original\HumanEval_67.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+In this task, you will be given a string that represents a number of apples and oranges 
+that are distributed in a basket of fruit this basket contains 
+apples, oranges, and mango fruits. Given the string that represents the total number of 
+the oranges and apples and an integer that represent the total number of the fruits 
+in the basket return the number of the mango fruits in the basket.
+
+Function signature:
+def fruit_distribution(s,n):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/67,ambiguous,prompts\generated\code\ambiguous\HumanEval_67.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string s of the exact form '<a> apples and <b> oranges', where <a> and <b> are non-negative integers, and an integer n representing the fruit count of a basket containing only apples, oranges and mangoes. It shall return the number of mangoes in the basket.
+
+Function signature:
+def fruit_distribution(s,n):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/67,incomplete,prompts\generated\code\incomplete\HumanEval_67.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string s and an integer n that is the total number of fruits in a basket containing only apples, oranges and mangoes. It shall return the number of mangoes in the basket.
+
+Function signature:
+def fruit_distribution(s,n):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/67,reviewed_ambiguous,prompts\generated\code\reviewed_ambiguous\HumanEval_67.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string s and an integer n. The string s shall be of the form '<a> apples and <b> oranges', where <a> and <b> are non-negative integers without leading zeros, and there is exactly one space between each word and number. n is the total number of apples, oranges, and mangoes in the basket. The function shall parse <a> and <b> as the number of apples and oranges and shall calculate the number of mangoes as n minus (<a> plus <b>). If n is less than <a> plus <b>, the function shall return 0. The function shall return the number of mangoes as a non-negative integer. If s does not match the required format, the function shall raise ValueError.
+
+Function signature:
+def fruit_distribution(s,n):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/67,reviewed_incomplete,prompts\generated\code\reviewed_incomplete\HumanEval_67.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string s and an integer n. The string s shall be of the form '<a> apples and <b> oranges', where <a> and <b> are non-negative integers. n is the total number of apples, oranges, and mangoes in the basket. The function shall read the apple count and the orange count from s and shall return the number of mangoes as n minus apples minus oranges. If that result is negative, the function shall raise ValueError because the apple and orange counts are not correct.
+
+Function signature:
+def fruit_distribution(s,n):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/75,high,prompts\generated\code\high\HumanEval_75.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes an integer a with a < 100. It shall return True if a is the product of exactly three prime numbers counted with multiplicity, meaning the same prime may appear more than once in the product. Otherwise, including for every a less than or equal to 1, it shall return False.
+
+Function signature:
+def is_multiply_prime(a):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/75,original,prompts\generated\code\original\HumanEval_75.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+Write a function that returns true if the given number is the multiplication of 3 prime numbers
+and false otherwise.
+Knowing that (a) is less then 100.
+
+Function signature:
+def is_multiply_prime(a):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/75,ambiguous,prompts\generated\code\ambiguous\HumanEval_75.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes an integer a with a < 100. It shall return True if a is built from three prime numbers, where the same prime may be used more than once. Otherwise, including for every a less than or equal to 1, it shall return False.
+
+Function signature:
+def is_multiply_prime(a):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/75,incomplete,prompts\generated\code\incomplete\HumanEval_75.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes an integer a with a < 100. It shall return True if a is a product of prime numbers counted with multiplicity, meaning the same prime may appear more than once in the product. Otherwise, including for every a less than or equal to 1, it shall return False.
+
+Function signature:
+def is_multiply_prime(a):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/75,reviewed_ambiguous,prompts\generated\code\reviewed_ambiguous\HumanEval_75.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes an integer a such that a < 100. It shall return True if and only if there exist three prime numbers, not necessarily distinct, whose product is equal to a. Otherwise it shall return False. For every a less than or equal to 1, including negative numbers and zero, the function shall return False. If a is not an integer, the function shall raise TypeError. If a is greater than or equal to 100, the function shall raise ValueError.
+
+Function signature:
+def is_multiply_prime(a):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/75,reviewed_incomplete,prompts\generated\code\reviewed_incomplete\HumanEval_75.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes an integer a such that a < 100. It shall return True if and only if a is the product of exactly three prime numbers, not necessarily distinct. Otherwise, including when a is less than or equal to 1, it shall return False. If a is not an integer, or if a is greater than or equal to 100, the function shall raise ValueError.
+
+Function signature:
+def is_multiply_prime(a):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/78,high,prompts\generated\code\high\HumanEval_78.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string num containing only hexadecimal digits (0-9 and uppercase A-F); num may be empty. It shall return the number of characters of num that are hexadecimal digits whose value is a prime number, namely 2, 3, 5, 7, B (11) and D (13). Every occurrence shall be counted. If num is empty, it shall return 0.
+
+Function signature:
+def hex_key(num):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/78,original,prompts\generated\code\original\HumanEval_78.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+You have been tasked to write a function that receives 
+a hexadecimal number as a string and counts the number of hexadecimal 
+digits that are primes (prime number, or a prime, is a natural number 
+greater than 1 that is not a product of two smaller natural numbers).
+Hexadecimal digits are 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, F.
+Prime numbers are 2, 3, 5, 7, 11, 13, 17,...
+So you have to determine a number of the following digits: 2, 3, 5, 7, 
+B (=decimal 11), D (=decimal 13).
+Note: you may assume the input is always correct or empty string, 
+and symbols A,B,C,D,E,F are always uppercase.
+
+Function signature:
+def hex_key(num):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/78,ambiguous,prompts\generated\code\ambiguous\HumanEval_78.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string num; num may be empty. It shall return how many of the digits of num are prime. Every occurrence shall be counted. If num is empty, it shall return 0.
+
+Function signature:
+def hex_key(num):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/78,incomplete,prompts\generated\code\incomplete\HumanEval_78.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string num containing only hexadecimal digits (0-9 and uppercase A-F); num may be empty. It shall return the number of characters of num that are hexadecimal digits. Every occurrence shall be counted. If num is empty, it shall return 0.
+
+Function signature:
+def hex_key(num):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/78,reviewed_ambiguous,prompts\generated\code\reviewed_ambiguous\HumanEval_78.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string num, which may be empty. It shall return how many characters in num are prime hexadecimal digits. The prime hexadecimal digits are 2, 3, 5, 7, B, D, b, and d. Every occurrence shall be counted. Every other character shall be ignored. If num is empty, it shall return 0.
+
+Function signature:
+def hex_key(num):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/78,reviewed_incomplete,prompts\generated\code\reviewed_incomplete\HumanEval_78.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string num that should contain only hexadecimal digits. It shall return how many characters are hexadecimal digits, counting 0-9 and uppercase A-F. Lowercase letters and every other character shall not be counted. Every counted occurrence is included. If num is empty, it shall return 0.
+
+Function signature:
+def hex_key(num):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/88,high,prompts\generated\code\high\HumanEval_88.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a list of non-negative integers. It shall return a new list containing the same elements, sorted in ascending order if the sum of the first and the last element of the input list is odd, and in descending order if that sum is even. For a list with one element, that element is both the first and the last element. For an empty list it shall return an empty list. The input list shall not be modified.
+
+Function signature:
+def sort_array(array):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/88,original,prompts\generated\code\original\HumanEval_88.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+Given an array of non-negative integers, return a copy of the given array after sorting,
+you will sort the given array in ascending order if the sum( first index value, last index value) is odd,
+or sort it in descending order if the sum( first index value, last index value) is even.
+
+Note:
+* don't change the given array.
+
+Function signature:
+def sort_array(array):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/88,ambiguous,prompts\generated\code\ambiguous\HumanEval_88.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a list of non-negative integers. It shall return a new list containing the same elements, sorted in ascending order if the sum of the edge values of the input list is odd, and in descending order if that sum is even. For an empty list it shall return an empty list. The input list shall not be modified.
+
+Function signature:
+def sort_array(array):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/88,incomplete,prompts\generated\code\incomplete\HumanEval_88.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a list of non-negative integers. It shall return a new list containing the same elements, sorted in ascending order if the sum of the first and the last element of the input list is odd. For a list with one element, that element is both the first and the last element. For an empty list it shall return an empty list. The input list shall not be modified.
+
+Function signature:
+def sort_array(array):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/88,reviewed_ambiguous,prompts\generated\code\reviewed_ambiguous\HumanEval_88.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a list of non-negative integers. The edge values are the first element and the last element. It shall return a new list with the same elements, sorted ascending if the sum of the edge values is odd and descending if that sum is even. A one-element list shall be returned as a new one-element list. An empty list shall return an empty list. The input list shall not be modified.
+
+Function signature:
+def sort_array(array):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/88,reviewed_incomplete,prompts\generated\code\reviewed_incomplete\HumanEval_88.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a list of non-negative integers. If the list is empty, it shall return an empty list. If the list has one element, that element is both the first and the last, and the function shall return a new list containing that element. If the sum of the first and last elements is odd, it shall return a new list of the same elements sorted in ascending order. If that sum is even, it shall return a new list of the same elements in their original order. The input list shall not be modified.
+
+Function signature:
+def sort_array(array):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/93,high,prompts\generated\code\high\HumanEval_93.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string message consisting of English letters and spaces. It shall return a new string obtained by, first, swapping the case of every letter (uppercase becomes lowercase and lowercase becomes uppercase) and, second, replacing every vowel (a, e, i, o, u in either case) with the letter that is two positions after it in the English alphabet, keeping the case produced by the first step. Spaces shall be left unchanged.
+
+Function signature:
+def encode(message):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/93,original,prompts\generated\code\original\HumanEval_93.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+Write a function that takes a message, and encodes in such a 
+way that it swaps case of all letters, replaces all vowels in 
+the message with the letter that appears 2 places ahead of that 
+vowel in the english alphabet. 
+Assume only letters.
+
+Function signature:
+def encode(message):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/93,ambiguous,prompts\generated\code\ambiguous\HumanEval_93.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string message consisting of English letters and spaces. It shall return a new string obtained by, first, swapping the case of every letter (uppercase becomes lowercase and lowercase becomes uppercase) and, second, replacing every vowel (a, e, i, o, u in either case) with the letter two places away from it in the English alphabet, keeping the case produced by the first step. Spaces shall be left unchanged.
+
+Function signature:
+def encode(message):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/93,incomplete,prompts\generated\code\incomplete\HumanEval_93.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string message consisting of English letters and spaces. It shall return a new string obtained by replacing every vowel (a, e, i, o, u in either case) with the letter that is two positions after it in the English alphabet, keeping its case. Spaces shall be left unchanged.
+
+Function signature:
+def encode(message):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/93,reviewed_ambiguous,prompts\generated\code\reviewed_ambiguous\HumanEval_93.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string message of English letters and spaces. It shall return a new string made in two steps. First, swap the case of every letter. Second, replace every vowel a, e, i, o, or u, in the case produced by the first step, with the letter two places later in the alphabet, so a becomes c and u becomes w, and the same shift applies to uppercase vowels. y is not a vowel. Spaces are unchanged. A character that is not an English letter or a space is unchanged.
+
+Function signature:
+def encode(message):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/93,reviewed_incomplete,prompts\generated\code\reviewed_incomplete\HumanEval_93.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string message of English letters and spaces. It shall return a new string in which every vowel a, e, i, o, or u, in either case, is replaced by the letter two positions later in the alphabet, keeping its case. Thus a becomes c, u becomes w, A becomes C, and U becomes W. Consonants and spaces are unchanged. An empty message shall return an empty string.
+
+Function signature:
+def encode(message):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/105,high,prompts\generated\code\high\HumanEval_105.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a list of integers arr. It shall ignore every element that is less than 1 or greater than 9. The remaining elements, including duplicates, shall be sorted in descending order, and each shall be replaced by its English name with a capital first letter: ""One"", ""Two"", ""Three"", ""Four"", ""Five"", ""Six"", ""Seven"", ""Eight"", ""Nine"". It shall return the resulting list of strings. If no element remains, it shall return an empty list.
+
+Function signature:
+def by_length(arr):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/105,original,prompts\generated\code\original\HumanEval_105.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+Given an array of integers, sort the integers that are between 1 and 9 inclusive,
+reverse the resulting array, and then replace each digit by its corresponding name from
+""One"", ""Two"", ""Three"", ""Four"", ""Five"", ""Six"", ""Seven"", ""Eight"", ""Nine"".
+
+If the array is empty, return an empty array.
+
+If the array has any strange number ignore it.
+
+Function signature:
+def by_length(arr):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/105,ambiguous,prompts\generated\code\ambiguous\HumanEval_105.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a list of integers arr. It shall ignore every element that is less than 1 or greater than 9. The remaining elements, including duplicates, shall be put in reverse order, and each shall be replaced by its English name with a capital first letter: ""One"", ""Two"", ""Three"", ""Four"", ""Five"", ""Six"", ""Seven"", ""Eight"", ""Nine"". It shall return the resulting list of strings. If no element remains, it shall return an empty list.
+
+Function signature:
+def by_length(arr):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/105,incomplete,prompts\generated\code\incomplete\HumanEval_105.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a list of integers arr. The elements, including duplicates, shall be sorted in descending order, and each shall be replaced by its English name with a capital first letter: ""One"", ""Two"", ""Three"", ""Four"", ""Five"", ""Six"", ""Seven"", ""Eight"", ""Nine"". It shall return the resulting list of strings. If arr is empty, it shall return an empty list.
+
+Function signature:
+def by_length(arr):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/105,reviewed_ambiguous,prompts\generated\code\reviewed_ambiguous\HumanEval_105.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a list of integers arr. It shall ignore every element less than 1 or greater than 9. It shall reverse the order of the remaining elements, including duplicates, and replace each with its English name with a capital first letter: One, Two, Three, Four, Five, Six, Seven, Eight, Nine. It shall return that list of strings. If no element remains, including when arr is empty, it shall return an empty list.
+
+Function signature:
+def by_length(arr):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/105,reviewed_incomplete,prompts\generated\code\reviewed_incomplete\HumanEval_105.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a list of integers arr. If arr is empty, it shall return an empty list. Otherwise it shall sort the elements in descending numeric order, keeping duplicates, and replace each with its English name with a capital first letter from One through Nine. If any element is less than 1 or greater than 9, the function shall raise ValueError.
+
+Function signature:
+def by_length(arr):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/109,high,prompts\generated\code\high\HumanEval_109.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a list arr of distinct integers. A right shift moves every element one position to the right and moves the last element to index 0. The function shall return True if arr can be made sorted in non-decreasing order by applying the right shift zero or more times, and False otherwise. If arr is empty, it shall return True.
+
+Function signature:
+def move_one_ball(arr):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/109,original,prompts\generated\code\original\HumanEval_109.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+We have an array 'arr' of N integers arr[1], arr[2], ..., arr[N].The
+numbers in the array will be randomly ordered. Your task is to determine if
+it is possible to get an array sorted in non-decreasing order by performing 
+the following operation on the given array:
+    You are allowed to perform right shift operation any number of times.
+
+One right shift operation means shifting all elements of the array by one
+position in the right direction. The last element of the array will be moved to
+the starting position in the array i.e. 0th index. 
+
+If it is possible to obtain the sorted array by performing the above operation
+then return True else return False.
+If the given array is empty then return True.
+
+Note: The given list is guaranteed to have unique elements.
+
+Function signature:
+def move_one_ball(arr):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/109,ambiguous,prompts\generated\code\ambiguous\HumanEval_109.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a list arr of distinct integers. The function shall return True if arr can be made sorted in non-decreasing order by shifting its elements, and False otherwise. If arr is empty, it shall return True.
+
+Function signature:
+def move_one_ball(arr):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/109,incomplete,prompts\generated\code\incomplete\HumanEval_109.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a list arr of distinct integers. The function shall return True if arr can be made sorted in non-decreasing order by applying the allowed operation zero or more times, and False otherwise. If arr is empty, it shall return True.
+
+Function signature:
+def move_one_ball(arr):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/109,reviewed_ambiguous,prompts\generated\code\reviewed_ambiguous\HumanEval_109.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a list arr of distinct integers. It shall return True if the list is empty or if some rotation makes it non-decreasing. A rotation moves a prefix of the list to the end, once, and includes the rotation that moves nothing. Otherwise it shall return False.
+
+Function signature:
+def move_one_ball(arr):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/109,reviewed_incomplete,prompts\generated\code\reviewed_incomplete\HumanEval_109.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a list arr of distinct integers. The allowed operation is to move the first element to the end of the list. The function shall return True if applying that operation zero or more times can make arr sorted in non-decreasing order, and False otherwise. If arr is empty, it shall return True.
+
+Function signature:
+def move_one_ball(arr):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/112,high,prompts\generated\code\high\HumanEval_112.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes two strings s and c. It shall remove from s every character that occurs anywhere in c, keeping the remaining characters in their original order. It shall return a tuple (result, is_palindrome), where result is the remaining string and is_palindrome is True if result reads the same forwards and backwards and False otherwise. An empty result counts as a palindrome.
+
+Function signature:
+def reverse_delete(s,c):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/112,original,prompts\generated\code\original\HumanEval_112.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+Task
+We are given two strings s and c, you have to deleted all the characters in s that are equal to any character in c
+then check if the result string is palindrome.
+A string is called palindrome if it reads the same backward as forward.
+You should return a tuple containing the result string and True/False for the check.
+
+Function signature:
+def reverse_delete(s,c):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/112,ambiguous,prompts\generated\code\ambiguous\HumanEval_112.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes two strings s and c. It shall remove c from s, keeping the remaining characters in their original order. It shall return a tuple (result, is_palindrome), where result is the remaining string and is_palindrome is True if result reads the same forwards and backwards and False otherwise. An empty result counts as a palindrome.
+
+Function signature:
+def reverse_delete(s,c):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/112,incomplete,prompts\generated\code\incomplete\HumanEval_112.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes two strings s and c. It shall remove from s every character that occurs anywhere in c, keeping the remaining characters in their original order, and then check whether the remaining string reads the same forwards and backwards. An empty result counts as a palindrome.
+
+Function signature:
+def reverse_delete(s,c):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/112,reviewed_ambiguous,prompts\generated\code\reviewed_ambiguous\HumanEval_112.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes two strings s and c. It shall remove from s every occurrence of every character that appears in c. The match is case-sensitive, and the remaining characters stay in their original order. If c is empty, s is unchanged. It shall return a tuple (result, is_palindrome), where result is the remaining string and is_palindrome is True when result reads the same forwards and backwards. An empty result is a palindrome.
+
+Function signature:
+def reverse_delete(s,c):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/112,reviewed_incomplete,prompts\generated\code\reviewed_incomplete\HumanEval_112.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes two strings s and c. It shall remove from s every character that occurs anywhere in c, using a case-sensitive match, and keep the remaining characters in their original order. It shall return a tuple (result, is_palindrome). result is the remaining string. is_palindrome is True when result reads the same forwards and backwards, and an empty result is a palindrome.
+
+Function signature:
+def reverse_delete(s,c):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/122,high,prompts\generated\code\high\HumanEval_122.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a non-empty list of integers arr and an integer k with 1 <= k <= len(arr). Considering only the first k elements of arr, it shall return the sum of those elements that have at most two digits, where a minus sign is not counted as a digit (so every element from -99 to 99 inclusive qualifies). If no element qualifies, it shall return 0.
+
+Function signature:
+def add_elements(arr, k):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/122,original,prompts\generated\code\original\HumanEval_122.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+Given a non-empty array of integers arr and an integer k, return
+the sum of the elements with at most two digits from the first k elements of arr.
+
+Constraints:
+    1. 1 <= len(arr) <= 100
+    2. 1 <= k <= len(arr)
+
+Function signature:
+def add_elements(arr, k):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/122,ambiguous,prompts\generated\code\ambiguous\HumanEval_122.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a non-empty list of integers arr and an integer k with 1 <= k <= len(arr). Considering only the first k elements of arr, it shall return the sum of the small elements. If no element qualifies, it shall return 0.
+
+Function signature:
+def add_elements(arr, k):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/122,incomplete,prompts\generated\code\incomplete\HumanEval_122.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a non-empty list of integers arr and an integer k with 1 <= k <= len(arr). It shall return the sum of the elements of arr that have at most two digits, where a minus sign is not counted as a digit (so every element from -99 to 99 inclusive qualifies). If no element qualifies, it shall return 0.
+
+Function signature:
+def add_elements(arr, k):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/122,reviewed_ambiguous,prompts\generated\code\reviewed_ambiguous\HumanEval_122.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a non-empty list of integers arr and an integer k with 1 <= k <= len(arr). Considering only the first k elements, it shall return the sum of those elements that are strictly less than 10. If none of those elements are strictly less than 10, it shall return 0.
+
+Function signature:
+def add_elements(arr, k):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/122,reviewed_incomplete,prompts\generated\code\reviewed_incomplete\HumanEval_122.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a non-empty list of integers arr and an integer k with 1 <= k <= len(arr). Considering only the first k elements, it shall return the sum of those elements that have at most two digits. A minus sign is not a digit, so every element from -99 to 99 inclusive qualifies. If none qualify, it shall return 0.
+
+Function signature:
+def add_elements(arr, k):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/129,high,prompts\generated\code\high\HumanEval_129.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes an N x N grid (N >= 2) of integers in which every value from 1 to N*N appears exactly once, and a positive integer k. A path of length k is a sequence of k cells, where cells may be visited more than once, the path may start at any cell, and each next cell shares an edge (up, down, left or right) with the previous cell; the path cannot leave the grid. Two paths are compared by the lists of the values on their cells in visiting order, using lexicographic order. The function shall return the list of values of the lexicographically smallest path of length k. The answer is guaranteed to be unique.
+
+Function signature:
+def minPath(grid, k):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/129,original,prompts\generated\code\original\HumanEval_129.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+Given a grid with N rows and N columns (N >= 2) and a positive integer k, 
+each cell of the grid contains a value. Every integer in the range [1, N * N]
+inclusive appears exactly once on the cells of the grid.
+
+You have to find the minimum path of length k in the grid. You can start
+from any cell, and in each step you can move to any of the neighbor cells,
+in other words, you can go to cells which share an edge with you current
+cell.
+Please note that a path of length k means visiting exactly k cells (not
+necessarily distinct).
+You CANNOT go off the grid.
+A path A (of length k) is considered less than a path B (of length k) if
+after making the ordered lists of the values on the cells that A and B go
+through (let's call them lst_A and lst_B), lst_A is lexicographically less
+than lst_B, in other words, there exist an integer index i (1 <= i <= k)
+such that lst_A[i] < lst_B[i] and for any j (1 <= j < i) we have
+lst_A[j] = lst_B[j].
+It is guaranteed that the answer is unique.
+Return an ordered list of the values on the cells that the minimum path go through.
+
+Function signature:
+def minPath(grid, k):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/129,ambiguous,prompts\generated\code\ambiguous\HumanEval_129.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes an N x N grid (N >= 2) of integers in which every value from 1 to N*N appears exactly once, and a positive integer k. A path of length k is a sequence of k cells, where cells may be visited more than once, the path may start at any cell, and each next cell shares an edge (up, down, left or right) with the previous cell; the path cannot leave the grid. The function shall return the list of values of the minimum path of length k. The answer is guaranteed to be unique.
+
+Function signature:
+def minPath(grid, k):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/129,incomplete,prompts\generated\code\incomplete\HumanEval_129.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes an N x N grid (N >= 2) of integers in which every value from 1 to N*N appears exactly once, and a positive integer k. A path of length k is a sequence of k cells, where cells may be visited more than once and the path may start at any cell; the path cannot leave the grid. Two paths are compared by the lists of the values on their cells in visiting order, using lexicographic order. The function shall return the list of values of the lexicographically smallest path of length k. The answer is guaranteed to be unique.
+
+Function signature:
+def minPath(grid, k):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/129,reviewed_ambiguous,prompts\generated\code\reviewed_ambiguous\HumanEval_129.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes an N by N grid, N >= 2, containing each integer from 1 to N*N exactly once, and a positive integer k. A path of length k is a sequence of k cells. Cells may be visited more than once, the path may start at any cell, and each next cell shares an edge (up, down, left, or right) with the previous cell. The path cannot leave the grid. The function shall return the list of cell values of the lexicographically smallest such path. The answer is guaranteed to be unique.
+
+Function signature:
+def minPath(grid, k):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/129,reviewed_incomplete,prompts\generated\code\reviewed_incomplete\HumanEval_129.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes an N by N grid, N >= 2, containing each integer from 1 to N*N exactly once, and a positive integer k. A path of length k is a sequence of k cells. Cells may be visited more than once and the path may start at any cell. Each next cell shares an edge with the previous cell: up, down, left, or right. Diagonal moves are not allowed. The path cannot leave the grid. Paths are compared by their lists of cell values in visit order, using lexicographic order. The function shall return the list of values of the lexicographically smallest path of length k. The answer is guaranteed to be unique.
+
+Function signature:
+def minPath(grid, k):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/132,high,prompts\generated\code\high\HumanEval_132.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string consisting only of the characters '[' and ']'. It shall return True if and only if the string contains a contiguous substring that is a correctly balanced bracket sequence in which at least one pair of brackets is nested inside another pair, such as ""[[]]"". Otherwise it shall return False.
+
+Function signature:
+def is_nested(string):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/132,original,prompts\generated\code\original\HumanEval_132.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+Create a function that takes a string as input which contains only square brackets.
+The function should return True if and only if there is a valid subsequence of brackets 
+where at least one bracket in the subsequence is nested.
+
+Function signature:
+def is_nested(string):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/132,ambiguous,prompts\generated\code\ambiguous\HumanEval_132.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string consisting only of the characters '[' and ']'. It shall return True if some brackets in the string are nested. Otherwise it shall return False.
+
+Function signature:
+def is_nested(string):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/132,incomplete,prompts\generated\code\incomplete\HumanEval_132.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string consisting only of the characters '[' and ']'. It shall return True if and only if the string contains a contiguous substring that is a correctly balanced bracket sequence. Otherwise it shall return False.
+
+Function signature:
+def is_nested(string):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/132,reviewed_ambiguous,prompts\generated\code\reviewed_ambiguous\HumanEval_132.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string consisting only of '[' and ']'. It shall return True if the string contains at least one nested bracket pair, meaning one bracket pair is entirely inside another pair, as in [[]]. A string such as [] or [][] shall return False. An empty string, a string with no complete pair, and an unbalanced string shall return False. The function shall not raise an exception for an unbalanced string.
+
+Function signature:
+def is_nested(string):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/132,reviewed_incomplete,prompts\generated\code\reviewed_incomplete\HumanEval_132.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string consisting only of '[' and ']'. It shall return True if and only if some contiguous substring is a non-empty correctly balanced bracket sequence. In a balanced sequence, every prefix has at least as many '[' as ']', and the whole substring has an equal number of each. Otherwise, including when the string is empty, it shall return False.
+
+Function signature:
+def is_nested(string):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/141,high,prompts\generated\code\high\HumanEval_141.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string file_name and shall return the string 'Yes' if all of the following conditions hold, and 'No' otherwise: (1) file_name contains at most three digit characters '0'-'9'; (2) file_name contains exactly one dot '.'; (3) the part before the dot is not empty and its first character is an alphabetic letter (accented letters such as 'é' also count as letters); (4) the part after the dot is exactly 'txt', 'exe' or 'dll' (case-sensitive).
+
+Function signature:
+def file_name_check(file_name):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/141,original,prompts\generated\code\original\HumanEval_141.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+Create a function which takes a string representing a file's name, and returns
+'Yes' if the the file's name is valid, and returns 'No' otherwise.
+A file's name is considered to be valid if and only if all the following conditions 
+are met:
+- There should not be more than three digits ('0'-'9') in the file's name.
+- The file's name contains exactly one dot '.'
+- The substring before the dot should not be empty, and it starts with a letter from 
+the latin alphapet ('a'-'z' and 'A'-'Z').
+- The substring after the dot should be one of these: ['txt', 'exe', 'dll']
+
+Function signature:
+def file_name_check(file_name):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/141,ambiguous,prompts\generated\code\ambiguous\HumanEval_141.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string file_name and shall return the string 'Yes' if all of the following conditions hold, and 'No' otherwise: (1) file_name contains at most three digit characters '0'-'9'; (2) file_name contains exactly one dot '.'; (3) the part before the dot is not empty and its first character is an alphabetic letter (accented letters such as 'é' also count as letters); (4) the part after the dot is a valid extension.
+
+Function signature:
+def file_name_check(file_name):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/141,incomplete,prompts\generated\code\incomplete\HumanEval_141.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string file_name and shall return the string 'Yes' if all of the following conditions hold, and 'No' otherwise: (1) file_name contains exactly one dot '.'; (2) the part before the dot is not empty and its first character is an alphabetic letter (accented letters such as 'é' also count as letters); (3) the part after the dot is exactly 'txt', 'exe' or 'dll' (case-sensitive).
+
+Function signature:
+def file_name_check(file_name):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/141,reviewed_ambiguous,prompts\generated\code\reviewed_ambiguous\HumanEval_141.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string file_name and shall return 'Yes' if all of the following hold, and 'No' otherwise. file_name contains at most three digit characters from 0 to 9. file_name contains exactly one dot. The part before the dot is not empty and its first character is a letter, and accented letters such as e-acute count as letters. The part after the dot is not empty and contains only lowercase English letters from a to z.
+
+Function signature:
+def file_name_check(file_name):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/141,reviewed_incomplete,prompts\generated\code\reviewed_incomplete\HumanEval_141.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string file_name and shall return 'Yes' if all of the following hold, and 'No' otherwise. file_name contains exactly one dot. The part before the dot is not empty and its first character is a letter, and accented letters such as e-acute count as letters. The part after the dot is exactly txt, exe, or dll, and the comparison is case-sensitive.
+
+Function signature:
+def file_name_check(file_name):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/149,high,prompts\generated\code\high\HumanEval_149.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a list of strings lst, which may contain duplicates and strings of different lengths. It shall remove every string that has an odd number of characters and return the remaining strings, keeping duplicates, sorted first by length in ascending order and, for strings of equal length, in alphabetical order.
+
+Function signature:
+def sorted_list_sum(lst):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/149,original,prompts\generated\code\original\HumanEval_149.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+Write a function that accepts a list of strings as a parameter,
+deletes the strings that have odd lengths from it,
+and returns the resulted list with a sorted order,
+The list is always a list of strings and never an array of numbers,
+and it may contain duplicates.
+The order of the list should be ascending by length of each word, and you
+should return the list sorted by that rule.
+If two words have the same length, sort the list alphabetically.
+The function should return a list of strings in sorted order.
+You may assume that all words will have the same length.
+
+Function signature:
+def sorted_list_sum(lst):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/149,ambiguous,prompts\generated\code\ambiguous\HumanEval_149.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a list of strings lst, which may contain duplicates and strings of different lengths. It shall remove every string that has an odd number of characters and return the remaining strings, keeping duplicates, in sorted order.
+
+Function signature:
+def sorted_list_sum(lst):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/149,incomplete,prompts\generated\code\incomplete\HumanEval_149.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a list of strings lst, which may contain duplicates and strings of different lengths. It shall return the strings, keeping duplicates, sorted first by length in ascending order and, for strings of equal length, in alphabetical order.
+
+Function signature:
+def sorted_list_sum(lst):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/149,reviewed_ambiguous,prompts\generated\code\reviewed_ambiguous\HumanEval_149.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a list of strings lst, which may contain duplicates and strings of different lengths. It shall remove every string whose number of characters is odd. It shall return the remaining strings, keeping duplicates, sorted in case-sensitive alphabetical order. Uppercase letters sort before lowercase letters. If no string remains, it shall return an empty list.
+
+Function signature:
+def sorted_list_sum(lst):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"
+HumanEval/149,reviewed_incomplete,prompts\generated\code\reviewed_incomplete\HumanEval_149.txt,"You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a list of strings lst, which may contain duplicates and strings of different lengths. It shall return the strings, keeping duplicates, sorted by length in ascending order and, for equal lengths, in case-sensitive alphabetical order. Uppercase letters sort before lowercase letters. If lst is empty, it shall return an empty list.
+
+Function signature:
+def sorted_list_sum(lst):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with ""# ASSUMPTION:"" at the top of the function body.
+- Do not include tests or example usage.
+"

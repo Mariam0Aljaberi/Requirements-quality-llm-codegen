@@ -1,0 +1,13 @@
+You are a Python developer. Implement the Python function described by the requirement below.
+
+Requirement:
+The function takes a string file_name and shall return the string 'Yes' if all of the following conditions hold, and 'No' otherwise: (1) file_name contains at most three digit characters '0'-'9'; (2) file_name contains exactly one dot '.'; (3) the part before the dot is not empty and its first character is an alphabetic letter (accented letters such as 'é' also count as letters); (4) the part after the dot is a valid extension.
+
+Function signature:
+def file_name_check(file_name):
+
+Instructions:
+- Return the complete function in a single ```python code block.
+- Use only the Python standard library.
+- If anything in the requirement is unclear or missing, make a reasonable decision and write each decision as a comment line starting with "# ASSUMPTION:" at the top of the function body.
+- Do not include tests or example usage.

@@ -1,0 +1,11 @@
+You are a requirements engineer. Review the software requirement below before it is given to a code generator. Check it against these quality characteristics from ISO/IEC/IEEE 29148: unambiguous, complete, consistent, singular, verifiable.
+
+Function signature:
+def file_name_check(file_name):
+
+Requirement:
+The function takes a string file_name and shall return the string 'Yes' if all of the following conditions hold, and 'No' otherwise: (1) file_name contains exactly one dot '.'; (2) the part before the dot is not empty and its first character is an alphabetic letter (accented letters such as 'é' also count as letters); (3) the part after the dot is exactly 'txt', 'exe' or 'dll' (case-sensitive).
+
+1. List every defect you find. For each defect give: the characteristic it violates, the exact phrase, and why it is a problem.
+2. Propose a rewritten requirement that fixes the defects. Where information is missing, choose the most likely intended behaviour and mark each such choice with [ASSUMED].
+Do not write any code.

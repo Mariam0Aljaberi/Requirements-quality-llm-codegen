@@ -1,0 +1,541 @@
+model,version,task_id,run,status,passed_all,tests_passed,tests_total,test_pass_rate,n_assumptions,first_error,file
+gpt-4.1,ambiguous,HumanEval/105,1,fail,0,209,1004,0.2082,4,"wrong output for input [[2, 1, 1, 4, 5, 8, 2, 3]]: expected ['Eight', 'Five', 'Four', 'Three', 'Two', 'Two', 'One', 'One'], got ['Three', 'Two', 'Eight', 'Five', 'Four', 'One', 'One', 'Two']",outputs\gpt-4.1\ambiguous\HumanEval_105__r1.md
+gpt-4.1,ambiguous,HumanEval/105,2,fail,0,209,1004,0.2082,4,"wrong output for input [[2, 1, 1, 4, 5, 8, 2, 3]]: expected ['Eight', 'Five', 'Four', 'Three', 'Two', 'Two', 'One', 'One'], got ['Three', 'Two', 'Eight', 'Five', 'Four', 'One', 'One', 'Two']",outputs\gpt-4.1\ambiguous\HumanEval_105__r2.md
+gpt-4.1,ambiguous,HumanEval/105,3,fail,0,209,1004,0.2082,4,"wrong output for input [[2, 1, 1, 4, 5, 8, 2, 3]]: expected ['Eight', 'Five', 'Four', 'Three', 'Two', 'Two', 'One', 'One'], got ['Three', 'Two', 'Eight', 'Five', 'Four', 'One', 'One', 'Two']",outputs\gpt-4.1\ambiguous\HumanEval_105__r3.md
+gpt-4.1,ambiguous,HumanEval/109,1,pass,1,958,958,1.0,3,,outputs\gpt-4.1\ambiguous\HumanEval_109__r1.md
+gpt-4.1,ambiguous,HumanEval/109,2,pass,1,958,958,1.0,4,,outputs\gpt-4.1\ambiguous\HumanEval_109__r2.md
+gpt-4.1,ambiguous,HumanEval/109,3,pass,1,958,958,1.0,3,,outputs\gpt-4.1\ambiguous\HumanEval_109__r3.md
+gpt-4.1,ambiguous,HumanEval/112,1,fail,0,131,1006,0.1302,4,"wrong output for input ['abcde', 'ae']: expected ('bcd', False), got ('abcde', False)",outputs\gpt-4.1\ambiguous\HumanEval_112__r1.md
+gpt-4.1,ambiguous,HumanEval/112,2,fail,0,131,1006,0.1302,4,"wrong output for input ['abcde', 'ae']: expected ('bcd', False), got ('abcde', False)",outputs\gpt-4.1\ambiguous\HumanEval_112__r2.md
+gpt-4.1,ambiguous,HumanEval/112,3,fail,0,131,1006,0.1302,4,"wrong output for input ['abcde', 'ae']: expected ('bcd', False), got ('abcde', False)",outputs\gpt-4.1\ambiguous\HumanEval_112__r3.md
+gpt-4.1,ambiguous,HumanEval/122,1,fail,0,316,1005,0.3144,3,"wrong output for input [[1, -2, -3, 41, 57, 76, 87, 88, 99], 3]: expected -4, got -3",outputs\gpt-4.1\ambiguous\HumanEval_122__r1.md
+gpt-4.1,ambiguous,HumanEval/122,2,fail,0,75,1005,0.0746,2,"wrong output for input [[1, -2, -3, 41, 57, 76, 87, 88, 99], 3]: expected -4, got -5",outputs\gpt-4.1\ambiguous\HumanEval_122__r2.md
+gpt-4.1,ambiguous,HumanEval/122,3,fail,0,75,1005,0.0746,2,"wrong output for input [[1, -2, -3, 41, 57, 76, 87, 88, 99], 3]: expected -4, got -5",outputs\gpt-4.1\ambiguous\HumanEval_122__r3.md
+gpt-4.1,ambiguous,HumanEval/129,1,pass,1,199,199,1.0,4,,outputs\gpt-4.1\ambiguous\HumanEval_129__r1.md
+gpt-4.1,ambiguous,HumanEval/129,2,pass,1,199,199,1.0,4,,outputs\gpt-4.1\ambiguous\HumanEval_129__r2.md
+gpt-4.1,ambiguous,HumanEval/129,3,pass,1,199,199,1.0,4,,outputs\gpt-4.1\ambiguous\HumanEval_129__r3.md
+gpt-4.1,ambiguous,HumanEval/132,1,fail,0,968,1014,0.9546,2,"wrong output for input ['[[]']: expected False, got True",outputs\gpt-4.1\ambiguous\HumanEval_132__r1.md
+gpt-4.1,ambiguous,HumanEval/132,2,fail,0,968,1014,0.9546,2,"wrong output for input ['[[]']: expected False, got True",outputs\gpt-4.1\ambiguous\HumanEval_132__r2.md
+gpt-4.1,ambiguous,HumanEval/132,3,fail,0,968,1014,0.9546,2,"wrong output for input ['[[]']: expected False, got True",outputs\gpt-4.1\ambiguous\HumanEval_132__r3.md
+gpt-4.1,ambiguous,HumanEval/141,1,fail,0,961,1026,0.9366,4,"wrong output for input ['s1sdf3.asd']: expected 'No', got 'Yes'",outputs\gpt-4.1\ambiguous\HumanEval_141__r1.md
+gpt-4.1,ambiguous,HumanEval/141,2,fail,0,961,1026,0.9366,4,"wrong output for input ['s1sdf3.asd']: expected 'No', got 'Yes'",outputs\gpt-4.1\ambiguous\HumanEval_141__r2.md
+gpt-4.1,ambiguous,HumanEval/141,3,fail,0,961,1026,0.9366,4,"wrong output for input ['s1sdf3.asd']: expected 'No', got 'Yes'",outputs\gpt-4.1\ambiguous\HumanEval_141__r3.md
+gpt-4.1,ambiguous,HumanEval/149,1,fail,0,395,986,0.4006,3,"wrong output for input [['aaaa', 'bbbb', 'dd', 'cc']]: expected ['cc', 'dd', 'aaaa', 'bbbb'], got ['aaaa', 'bbbb', 'cc', 'dd']",outputs\gpt-4.1\ambiguous\HumanEval_149__r1.md
+gpt-4.1,ambiguous,HumanEval/149,2,fail,0,395,986,0.4006,4,"wrong output for input [['aaaa', 'bbbb', 'dd', 'cc']]: expected ['cc', 'dd', 'aaaa', 'bbbb'], got ['aaaa', 'bbbb', 'cc', 'dd']",outputs\gpt-4.1\ambiguous\HumanEval_149__r2.md
+gpt-4.1,ambiguous,HumanEval/149,3,fail,0,395,986,0.4006,3,"wrong output for input [['aaaa', 'bbbb', 'dd', 'cc']]: expected ['cc', 'dd', 'aaaa', 'bbbb'], got ['aaaa', 'bbbb', 'cc', 'dd']",outputs\gpt-4.1\ambiguous\HumanEval_149__r3.md
+gpt-4.1,ambiguous,HumanEval/40,1,fail,0,931,988,0.9423,3,"wrong output for input [[1, 3, -2, 1]]: expected True, got False",outputs\gpt-4.1\ambiguous\HumanEval_40__r1.md
+gpt-4.1,ambiguous,HumanEval/40,2,fail,0,931,988,0.9423,2,"wrong output for input [[1, 3, -2, 1]]: expected True, got False",outputs\gpt-4.1\ambiguous\HumanEval_40__r2.md
+gpt-4.1,ambiguous,HumanEval/40,3,fail,0,931,988,0.9423,2,"wrong output for input [[1, 3, -2, 1]]: expected True, got False",outputs\gpt-4.1\ambiguous\HumanEval_40__r3.md
+gpt-4.1,ambiguous,HumanEval/66,1,fail,0,67,1008,0.0665,2,"wrong output for input ['abAB']: expected 131, got 3",outputs\gpt-4.1\ambiguous\HumanEval_66__r1.md
+gpt-4.1,ambiguous,HumanEval/66,2,fail,0,67,1008,0.0665,2,"wrong output for input ['abAB']: expected 131, got 3",outputs\gpt-4.1\ambiguous\HumanEval_66__r2.md
+gpt-4.1,ambiguous,HumanEval/66,3,fail,0,67,1008,0.0665,2,"wrong output for input ['abAB']: expected 131, got 3",outputs\gpt-4.1\ambiguous\HumanEval_66__r3.md
+gpt-4.1,ambiguous,HumanEval/67,1,pass,1,348,348,1.0,5,,outputs\gpt-4.1\ambiguous\HumanEval_67__r1.md
+gpt-4.1,ambiguous,HumanEval/67,2,pass,1,348,348,1.0,4,,outputs\gpt-4.1\ambiguous\HumanEval_67__r2.md
+gpt-4.1,ambiguous,HumanEval/67,3,pass,1,348,348,1.0,5,,outputs\gpt-4.1\ambiguous\HumanEval_67__r3.md
+gpt-4.1,ambiguous,HumanEval/75,1,pass,1,97,97,1.0,5,,outputs\gpt-4.1\ambiguous\HumanEval_75__r1.md
+gpt-4.1,ambiguous,HumanEval/75,2,pass,1,97,97,1.0,5,,outputs\gpt-4.1\ambiguous\HumanEval_75__r2.md
+gpt-4.1,ambiguous,HumanEval/75,3,pass,1,97,97,1.0,4,,outputs\gpt-4.1\ambiguous\HumanEval_75__r3.md
+gpt-4.1,ambiguous,HumanEval/78,1,fail,0,99,1013,0.0977,3,"wrong output for input ['AB']: expected 1, got 0",outputs\gpt-4.1\ambiguous\HumanEval_78__r1.md
+gpt-4.1,ambiguous,HumanEval/78,2,fail,0,99,1013,0.0977,3,"wrong output for input ['AB']: expected 1, got 0",outputs\gpt-4.1\ambiguous\HumanEval_78__r2.md
+gpt-4.1,ambiguous,HumanEval/78,3,fail,0,99,1013,0.0977,3,"wrong output for input ['AB']: expected 1, got 0",outputs\gpt-4.1\ambiguous\HumanEval_78__r3.md
+gpt-4.1,ambiguous,HumanEval/88,1,pass,1,1007,1007,1.0,4,,outputs\gpt-4.1\ambiguous\HumanEval_88__r1.md
+gpt-4.1,ambiguous,HumanEval/88,2,pass,1,1007,1007,1.0,4,,outputs\gpt-4.1\ambiguous\HumanEval_88__r2.md
+gpt-4.1,ambiguous,HumanEval/88,3,pass,1,1007,1007,1.0,4,,outputs\gpt-4.1\ambiguous\HumanEval_88__r3.md
+gpt-4.1,ambiguous,HumanEval/93,1,pass,1,1005,1005,1.0,5,,outputs\gpt-4.1\ambiguous\HumanEval_93__r1.md
+gpt-4.1,ambiguous,HumanEval/93,2,pass,1,1005,1005,1.0,5,,outputs\gpt-4.1\ambiguous\HumanEval_93__r2.md
+gpt-4.1,ambiguous,HumanEval/93,3,pass,1,1005,1005,1.0,5,,outputs\gpt-4.1\ambiguous\HumanEval_93__r3.md
+gpt-4.1,high,HumanEval/105,1,pass,1,1004,1004,1.0,4,,outputs\gpt-4.1\high\HumanEval_105__r1.md
+gpt-4.1,high,HumanEval/105,2,pass,1,1004,1004,1.0,4,,outputs\gpt-4.1\high\HumanEval_105__r2.md
+gpt-4.1,high,HumanEval/105,3,pass,1,1004,1004,1.0,4,,outputs\gpt-4.1\high\HumanEval_105__r3.md
+gpt-4.1,high,HumanEval/109,1,pass,1,958,958,1.0,4,,outputs\gpt-4.1\high\HumanEval_109__r1.md
+gpt-4.1,high,HumanEval/109,2,pass,1,958,958,1.0,3,,outputs\gpt-4.1\high\HumanEval_109__r2.md
+gpt-4.1,high,HumanEval/109,3,pass,1,958,958,1.0,2,,outputs\gpt-4.1\high\HumanEval_109__r3.md
+gpt-4.1,high,HumanEval/112,1,pass,1,1006,1006,1.0,4,,outputs\gpt-4.1\high\HumanEval_112__r1.md
+gpt-4.1,high,HumanEval/112,2,pass,1,1006,1006,1.0,4,,outputs\gpt-4.1\high\HumanEval_112__r2.md
+gpt-4.1,high,HumanEval/112,3,pass,1,1006,1006,1.0,4,,outputs\gpt-4.1\high\HumanEval_112__r3.md
+gpt-4.1,high,HumanEval/122,1,pass,1,1005,1005,1.0,5,,outputs\gpt-4.1\high\HumanEval_122__r1.md
+gpt-4.1,high,HumanEval/122,2,pass,1,1005,1005,1.0,5,,outputs\gpt-4.1\high\HumanEval_122__r2.md
+gpt-4.1,high,HumanEval/122,3,pass,1,1005,1005,1.0,3,,outputs\gpt-4.1\high\HumanEval_122__r3.md
+gpt-4.1,high,HumanEval/129,1,pass,1,199,199,1.0,3,,outputs\gpt-4.1\high\HumanEval_129__r1.md
+gpt-4.1,high,HumanEval/129,2,timeout,0,0,199,0.0,3,whole run exceeded 120s,outputs\gpt-4.1\high\HumanEval_129__r2.md
+gpt-4.1,high,HumanEval/129,3,pass,1,199,199,1.0,4,,outputs\gpt-4.1\high\HumanEval_129__r3.md
+gpt-4.1,high,HumanEval/132,1,pass,1,1014,1014,1.0,3,,outputs\gpt-4.1\high\HumanEval_132__r1.md
+gpt-4.1,high,HumanEval/132,2,pass,1,1014,1014,1.0,3,,outputs\gpt-4.1\high\HumanEval_132__r2.md
+gpt-4.1,high,HumanEval/132,3,pass,1,1014,1014,1.0,3,,outputs\gpt-4.1\high\HumanEval_132__r3.md
+gpt-4.1,high,HumanEval/141,1,pass,1,1026,1026,1.0,4,,outputs\gpt-4.1\high\HumanEval_141__r1.md
+gpt-4.1,high,HumanEval/141,2,pass,1,1026,1026,1.0,4,,outputs\gpt-4.1\high\HumanEval_141__r2.md
+gpt-4.1,high,HumanEval/141,3,pass,1,1026,1026,1.0,4,,outputs\gpt-4.1\high\HumanEval_141__r3.md
+gpt-4.1,high,HumanEval/149,1,pass,1,986,986,1.0,3,,outputs\gpt-4.1\high\HumanEval_149__r1.md
+gpt-4.1,high,HumanEval/149,2,pass,1,986,986,1.0,4,,outputs\gpt-4.1\high\HumanEval_149__r2.md
+gpt-4.1,high,HumanEval/149,3,pass,1,986,986,1.0,4,,outputs\gpt-4.1\high\HumanEval_149__r3.md
+gpt-4.1,high,HumanEval/40,1,pass,1,988,988,1.0,3,,outputs\gpt-4.1\high\HumanEval_40__r1.md
+gpt-4.1,high,HumanEval/40,2,pass,1,988,988,1.0,3,,outputs\gpt-4.1\high\HumanEval_40__r2.md
+gpt-4.1,high,HumanEval/40,3,pass,1,988,988,1.0,3,,outputs\gpt-4.1\high\HumanEval_40__r3.md
+gpt-4.1,high,HumanEval/66,1,pass,1,1008,1008,1.0,2,,outputs\gpt-4.1\high\HumanEval_66__r1.md
+gpt-4.1,high,HumanEval/66,2,pass,1,1008,1008,1.0,2,,outputs\gpt-4.1\high\HumanEval_66__r2.md
+gpt-4.1,high,HumanEval/66,3,pass,1,1008,1008,1.0,2,,outputs\gpt-4.1\high\HumanEval_66__r3.md
+gpt-4.1,high,HumanEval/67,1,pass,1,348,348,1.0,3,,outputs\gpt-4.1\high\HumanEval_67__r1.md
+gpt-4.1,high,HumanEval/67,2,pass,1,348,348,1.0,3,,outputs\gpt-4.1\high\HumanEval_67__r2.md
+gpt-4.1,high,HumanEval/67,3,pass,1,348,348,1.0,3,,outputs\gpt-4.1\high\HumanEval_67__r3.md
+gpt-4.1,high,HumanEval/75,1,pass,1,97,97,1.0,4,,outputs\gpt-4.1\high\HumanEval_75__r1.md
+gpt-4.1,high,HumanEval/75,2,pass,1,97,97,1.0,4,,outputs\gpt-4.1\high\HumanEval_75__r2.md
+gpt-4.1,high,HumanEval/75,3,pass,1,97,97,1.0,3,,outputs\gpt-4.1\high\HumanEval_75__r3.md
+gpt-4.1,high,HumanEval/78,1,pass,1,1013,1013,1.0,4,,outputs\gpt-4.1\high\HumanEval_78__r1.md
+gpt-4.1,high,HumanEval/78,2,pass,1,1013,1013,1.0,3,,outputs\gpt-4.1\high\HumanEval_78__r2.md
+gpt-4.1,high,HumanEval/78,3,pass,1,1013,1013,1.0,4,,outputs\gpt-4.1\high\HumanEval_78__r3.md
+gpt-4.1,high,HumanEval/88,1,pass,1,1007,1007,1.0,4,,outputs\gpt-4.1\high\HumanEval_88__r1.md
+gpt-4.1,high,HumanEval/88,2,pass,1,1007,1007,1.0,4,,outputs\gpt-4.1\high\HumanEval_88__r2.md
+gpt-4.1,high,HumanEval/88,3,pass,1,1007,1007,1.0,4,,outputs\gpt-4.1\high\HumanEval_88__r3.md
+gpt-4.1,high,HumanEval/93,1,pass,1,1005,1005,1.0,7,,outputs\gpt-4.1\high\HumanEval_93__r1.md
+gpt-4.1,high,HumanEval/93,2,pass,1,1005,1005,1.0,7,,outputs\gpt-4.1\high\HumanEval_93__r2.md
+gpt-4.1,high,HumanEval/93,3,pass,1,1005,1005,1.0,7,,outputs\gpt-4.1\high\HumanEval_93__r3.md
+gpt-4.1,incomplete,HumanEval/105,1,fail,0,174,1004,0.1733,3,"KeyError: 55 (input [[1, -1, 55]])",outputs\gpt-4.1\incomplete\HumanEval_105__r1.md
+gpt-4.1,incomplete,HumanEval/105,2,fail,0,174,1004,0.1733,3,"KeyError: 55 (input [[1, -1, 55]])",outputs\gpt-4.1\incomplete\HumanEval_105__r2.md
+gpt-4.1,incomplete,HumanEval/105,3,pass,1,1004,1004,1.0,3,,outputs\gpt-4.1\incomplete\HumanEval_105__r3.md
+gpt-4.1,incomplete,HumanEval/109,1,pass,1,958,958,1.0,4,,outputs\gpt-4.1\incomplete\HumanEval_109__r1.md
+gpt-4.1,incomplete,HumanEval/109,2,fail,0,118,958,0.1232,8,"wrong output for input [[4, 3, 1, 2]]: expected False, got True",outputs\gpt-4.1\incomplete\HumanEval_109__r2.md
+gpt-4.1,incomplete,HumanEval/109,3,fail,0,118,958,0.1232,7,"wrong output for input [[4, 3, 1, 2]]: expected False, got True",outputs\gpt-4.1\incomplete\HumanEval_109__r3.md
+gpt-4.1,incomplete,HumanEval/112,1,fail,0,0,1006,0.0,4,"wrong output for input ['abcde', 'ae']: expected ('bcd', False), got False",outputs\gpt-4.1\incomplete\HumanEval_112__r1.md
+gpt-4.1,incomplete,HumanEval/112,2,pass,1,1006,1006,1.0,4,,outputs\gpt-4.1\incomplete\HumanEval_112__r2.md
+gpt-4.1,incomplete,HumanEval/112,3,fail,0,0,1006,0.0,4,"wrong output for input ['abcde', 'ae']: expected ('bcd', False), got False",outputs\gpt-4.1\incomplete\HumanEval_112__r3.md
+gpt-4.1,incomplete,HumanEval/122,1,fail,0,430,1005,0.4279,3,"wrong output for input [[1, -2, -3, 41, 57, 76, 87, 88, 99], 3]: expected -4, got 444",outputs\gpt-4.1\incomplete\HumanEval_122__r1.md
+gpt-4.1,incomplete,HumanEval/122,2,fail,0,430,1005,0.4279,3,"wrong output for input [[1, -2, -3, 41, 57, 76, 87, 88, 99], 3]: expected -4, got 444",outputs\gpt-4.1\incomplete\HumanEval_122__r2.md
+gpt-4.1,incomplete,HumanEval/122,3,fail,0,430,1005,0.4279,3,"wrong output for input [[1, -2, -3, 41, 57, 76, 87, 88, 99], 3]: expected -4, got 444",outputs\gpt-4.1\incomplete\HumanEval_122__r3.md
+gpt-4.1,incomplete,HumanEval/129,1,timeout,0,0,199,0.0,6,whole run exceeded 120s,outputs\gpt-4.1\incomplete\HumanEval_129__r1.md
+gpt-4.1,incomplete,HumanEval/129,2,pass,1,199,199,1.0,5,,outputs\gpt-4.1\incomplete\HumanEval_129__r2.md
+gpt-4.1,incomplete,HumanEval/129,3,fail,0,11,199,0.0553,6,"wrong output for input [[[1, 2, 3], [4, 5, 6], [7, 8, 9]], 3]: expected [1, 2, 1], got [1, 1, 1]",outputs\gpt-4.1\incomplete\HumanEval_129__r3.md
+gpt-4.1,incomplete,HumanEval/132,1,fail,0,956,1014,0.9428,3,"wrong output for input ['[]]]]]]][[[[[]']: expected False, got True",outputs\gpt-4.1\incomplete\HumanEval_132__r1.md
+gpt-4.1,incomplete,HumanEval/132,2,fail,0,956,1014,0.9428,3,"wrong output for input ['[]]]]]]][[[[[]']: expected False, got True",outputs\gpt-4.1\incomplete\HumanEval_132__r2.md
+gpt-4.1,incomplete,HumanEval/132,3,fail,0,956,1014,0.9428,3,"wrong output for input ['[]]]]]]][[[[[]']: expected False, got True",outputs\gpt-4.1\incomplete\HumanEval_132__r3.md
+gpt-4.1,incomplete,HumanEval/141,1,fail,0,1019,1026,0.9932,3,"wrong output for input ['His12FILE94.exe']: expected 'No', got 'Yes'",outputs\gpt-4.1\incomplete\HumanEval_141__r1.md
+gpt-4.1,incomplete,HumanEval/141,2,fail,0,1019,1026,0.9932,3,"wrong output for input ['His12FILE94.exe']: expected 'No', got 'Yes'",outputs\gpt-4.1\incomplete\HumanEval_141__r2.md
+gpt-4.1,incomplete,HumanEval/141,3,fail,0,1019,1026,0.9932,3,"wrong output for input ['His12FILE94.exe']: expected 'No', got 'Yes'",outputs\gpt-4.1\incomplete\HumanEval_141__r3.md
+gpt-4.1,incomplete,HumanEval/149,1,fail,0,9,986,0.0091,3,"wrong output for input [['aa', 'a', 'aaa']]: expected ['aa'], got ['a', 'aa', 'aaa']",outputs\gpt-4.1\incomplete\HumanEval_149__r1.md
+gpt-4.1,incomplete,HumanEval/149,2,fail,0,9,986,0.0091,3,"wrong output for input [['aa', 'a', 'aaa']]: expected ['aa'], got ['a', 'aa', 'aaa']",outputs\gpt-4.1\incomplete\HumanEval_149__r2.md
+gpt-4.1,incomplete,HumanEval/149,3,fail,0,9,986,0.0091,3,"wrong output for input [['aa', 'a', 'aaa']]: expected ['aa'], got ['a', 'aa', 'aaa']",outputs\gpt-4.1\incomplete\HumanEval_149__r3.md
+gpt-4.1,incomplete,HumanEval/40,1,pass,1,988,988,1.0,3,,outputs\gpt-4.1\incomplete\HumanEval_40__r1.md
+gpt-4.1,incomplete,HumanEval/40,2,pass,1,988,988,1.0,3,,outputs\gpt-4.1\incomplete\HumanEval_40__r2.md
+gpt-4.1,incomplete,HumanEval/40,3,fail,0,434,988,0.4393,3,"wrong output for input [[1, 3, 5, -1]]: expected False, got True",outputs\gpt-4.1\incomplete\HumanEval_40__r3.md
+gpt-4.1,incomplete,HumanEval/66,1,fail,0,20,1008,0.0198,2,"wrong output for input ['abAB']: expected 131, got 326",outputs\gpt-4.1\incomplete\HumanEval_66__r1.md
+gpt-4.1,incomplete,HumanEval/66,2,fail,0,20,1008,0.0198,2,"wrong output for input ['abAB']: expected 131, got 326",outputs\gpt-4.1\incomplete\HumanEval_66__r2.md
+gpt-4.1,incomplete,HumanEval/66,3,fail,0,20,1008,0.0198,2,"wrong output for input ['abAB']: expected 131, got 326",outputs\gpt-4.1\incomplete\HumanEval_66__r3.md
+gpt-4.1,incomplete,HumanEval/67,1,fail,0,38,348,0.1092,5,"wrong output for input ['5 apples and 6 oranges', 19]: expected 8, got 19",outputs\gpt-4.1\incomplete\HumanEval_67__r1.md
+gpt-4.1,incomplete,HumanEval/67,2,pass,1,348,348,1.0,6,,outputs\gpt-4.1\incomplete\HumanEval_67__r2.md
+gpt-4.1,incomplete,HumanEval/67,3,fail,0,38,348,0.1092,5,"wrong output for input ['5 apples and 6 oranges', 19]: expected 8, got 19",outputs\gpt-4.1\incomplete\HumanEval_67__r3.md
+gpt-4.1,incomplete,HumanEval/75,1,fail,0,58,97,0.5979,4,"wrong output for input [5]: expected False, got True",outputs\gpt-4.1\incomplete\HumanEval_75__r1.md
+gpt-4.1,incomplete,HumanEval/75,2,fail,0,78,97,0.8041,5,"wrong output for input [49]: expected False, got True",outputs\gpt-4.1\incomplete\HumanEval_75__r2.md
+gpt-4.1,incomplete,HumanEval/75,3,fail,0,48,97,0.4948,4,"wrong output for input [5]: expected False, got True",outputs\gpt-4.1\incomplete\HumanEval_75__r3.md
+gpt-4.1,incomplete,HumanEval/78,1,fail,0,33,1013,0.0326,3,"wrong output for input ['AB']: expected 1, got 2",outputs\gpt-4.1\incomplete\HumanEval_78__r1.md
+gpt-4.1,incomplete,HumanEval/78,2,fail,0,33,1013,0.0326,3,"wrong output for input ['AB']: expected 1, got 2",outputs\gpt-4.1\incomplete\HumanEval_78__r2.md
+gpt-4.1,incomplete,HumanEval/78,3,fail,0,33,1013,0.0326,3,"wrong output for input ['AB']: expected 1, got 2",outputs\gpt-4.1\incomplete\HumanEval_78__r3.md
+gpt-4.1,incomplete,HumanEval/88,1,fail,0,495,1007,0.4916,4,"wrong output for input [[2, 4, 3, 0, 1, 5, 6]]: expected [6, 5, 4, 3, 2, 1, 0], got [2, 4, 3, 0, 1, 5, 6]",outputs\gpt-4.1\incomplete\HumanEval_88__r1.md
+gpt-4.1,incomplete,HumanEval/88,2,fail,0,495,1007,0.4916,4,"wrong output for input [[2, 4, 3, 0, 1, 5, 6]]: expected [6, 5, 4, 3, 2, 1, 0], got [2, 4, 3, 0, 1, 5, 6]",outputs\gpt-4.1\incomplete\HumanEval_88__r2.md
+gpt-4.1,incomplete,HumanEval/88,3,fail,0,495,1007,0.4916,4,"wrong output for input [[2, 4, 3, 0, 1, 5, 6]]: expected [6, 5, 4, 3, 2, 1, 0], got [2, 4, 3, 0, 1, 5, 6]",outputs\gpt-4.1\incomplete\HumanEval_88__r3.md
+gpt-4.1,incomplete,HumanEval/93,1,fail,0,1,1005,0.001,5,"wrong output for input ['TEST']: expected 'tgst', got 'TGST'",outputs\gpt-4.1\incomplete\HumanEval_93__r1.md
+gpt-4.1,incomplete,HumanEval/93,2,fail,0,1,1005,0.001,6,"wrong output for input ['TEST']: expected 'tgst', got 'TGST'",outputs\gpt-4.1\incomplete\HumanEval_93__r2.md
+gpt-4.1,incomplete,HumanEval/93,3,fail,0,1,1005,0.001,6,"wrong output for input ['TEST']: expected 'tgst', got 'TGST'",outputs\gpt-4.1\incomplete\HumanEval_93__r3.md
+gpt-4.1,original,HumanEval/105,1,pass,1,1004,1004,1.0,4,,outputs\gpt-4.1\original\HumanEval_105__r1.md
+gpt-4.1,original,HumanEval/105,2,pass,1,1004,1004,1.0,4,,outputs\gpt-4.1\original\HumanEval_105__r2.md
+gpt-4.1,original,HumanEval/105,3,pass,1,1004,1004,1.0,5,,outputs\gpt-4.1\original\HumanEval_105__r3.md
+gpt-4.1,original,HumanEval/109,1,pass,1,958,958,1.0,4,,outputs\gpt-4.1\original\HumanEval_109__r1.md
+gpt-4.1,original,HumanEval/109,2,pass,1,958,958,1.0,3,,outputs\gpt-4.1\original\HumanEval_109__r2.md
+gpt-4.1,original,HumanEval/109,3,pass,1,958,958,1.0,4,,outputs\gpt-4.1\original\HumanEval_109__r3.md
+gpt-4.1,original,HumanEval/112,1,pass,1,1006,1006,1.0,5,,outputs\gpt-4.1\original\HumanEval_112__r1.md
+gpt-4.1,original,HumanEval/112,2,pass,1,1006,1006,1.0,5,,outputs\gpt-4.1\original\HumanEval_112__r2.md
+gpt-4.1,original,HumanEval/112,3,pass,1,1006,1006,1.0,4,,outputs\gpt-4.1\original\HumanEval_112__r3.md
+gpt-4.1,original,HumanEval/122,1,pass,1,1005,1005,1.0,3,,outputs\gpt-4.1\original\HumanEval_122__r1.md
+gpt-4.1,original,HumanEval/122,2,pass,1,1005,1005,1.0,3,,outputs\gpt-4.1\original\HumanEval_122__r2.md
+gpt-4.1,original,HumanEval/122,3,pass,1,1005,1005,1.0,3,,outputs\gpt-4.1\original\HumanEval_122__r3.md
+gpt-4.1,original,HumanEval/129,1,pass,1,199,199,1.0,5,,outputs\gpt-4.1\original\HumanEval_129__r1.md
+gpt-4.1,original,HumanEval/129,2,pass,1,199,199,1.0,5,,outputs\gpt-4.1\original\HumanEval_129__r2.md
+gpt-4.1,original,HumanEval/129,3,pass,1,199,199,1.0,5,,outputs\gpt-4.1\original\HumanEval_129__r3.md
+gpt-4.1,original,HumanEval/132,1,fail,0,984,1014,0.9704,4,"wrong output for input ['[][][]']: expected False, got True",outputs\gpt-4.1\original\HumanEval_132__r1.md
+gpt-4.1,original,HumanEval/132,2,fail,0,963,1014,0.9497,4,"wrong output for input ['[]]]]]]][[[[[]']: expected False, got True",outputs\gpt-4.1\original\HumanEval_132__r2.md
+gpt-4.1,original,HumanEval/132,3,fail,0,963,1014,0.9497,4,"wrong output for input ['[]]]]]]][[[[[]']: expected False, got True",outputs\gpt-4.1\original\HumanEval_132__r3.md
+gpt-4.1,original,HumanEval/141,1,pass,1,1026,1026,1.0,4,,outputs\gpt-4.1\original\HumanEval_141__r1.md
+gpt-4.1,original,HumanEval/141,2,pass,1,1026,1026,1.0,4,,outputs\gpt-4.1\original\HumanEval_141__r2.md
+gpt-4.1,original,HumanEval/141,3,pass,1,1026,1026,1.0,4,,outputs\gpt-4.1\original\HumanEval_141__r3.md
+gpt-4.1,original,HumanEval/149,1,pass,1,986,986,1.0,5,,outputs\gpt-4.1\original\HumanEval_149__r1.md
+gpt-4.1,original,HumanEval/149,2,pass,1,986,986,1.0,5,,outputs\gpt-4.1\original\HumanEval_149__r2.md
+gpt-4.1,original,HumanEval/149,3,pass,1,986,986,1.0,5,,outputs\gpt-4.1\original\HumanEval_149__r3.md
+gpt-4.1,original,HumanEval/40,1,pass,1,988,988,1.0,3,,outputs\gpt-4.1\original\HumanEval_40__r1.md
+gpt-4.1,original,HumanEval/40,2,pass,1,988,988,1.0,3,,outputs\gpt-4.1\original\HumanEval_40__r2.md
+gpt-4.1,original,HumanEval/40,3,pass,1,988,988,1.0,3,,outputs\gpt-4.1\original\HumanEval_40__r3.md
+gpt-4.1,original,HumanEval/66,1,pass,1,1008,1008,1.0,2,,outputs\gpt-4.1\original\HumanEval_66__r1.md
+gpt-4.1,original,HumanEval/66,2,pass,1,1008,1008,1.0,2,,outputs\gpt-4.1\original\HumanEval_66__r2.md
+gpt-4.1,original,HumanEval/66,3,pass,1,1008,1008,1.0,2,,outputs\gpt-4.1\original\HumanEval_66__r3.md
+gpt-4.1,original,HumanEval/67,1,pass,1,348,348,1.0,6,,outputs\gpt-4.1\original\HumanEval_67__r1.md
+gpt-4.1,original,HumanEval/67,2,pass,1,348,348,1.0,6,,outputs\gpt-4.1\original\HumanEval_67__r2.md
+gpt-4.1,original,HumanEval/67,3,pass,1,348,348,1.0,5,,outputs\gpt-4.1\original\HumanEval_67__r3.md
+gpt-4.1,original,HumanEval/75,1,pass,1,97,97,1.0,5,,outputs\gpt-4.1\original\HumanEval_75__r1.md
+gpt-4.1,original,HumanEval/75,2,pass,1,97,97,1.0,5,,outputs\gpt-4.1\original\HumanEval_75__r2.md
+gpt-4.1,original,HumanEval/75,3,pass,1,97,97,1.0,5,,outputs\gpt-4.1\original\HumanEval_75__r3.md
+gpt-4.1,original,HumanEval/78,1,pass,1,1013,1013,1.0,3,,outputs\gpt-4.1\original\HumanEval_78__r1.md
+gpt-4.1,original,HumanEval/78,2,pass,1,1013,1013,1.0,3,,outputs\gpt-4.1\original\HumanEval_78__r2.md
+gpt-4.1,original,HumanEval/78,3,pass,1,1013,1013,1.0,3,,outputs\gpt-4.1\original\HumanEval_78__r3.md
+gpt-4.1,original,HumanEval/88,1,pass,1,1007,1007,1.0,3,,outputs\gpt-4.1\original\HumanEval_88__r1.md
+gpt-4.1,original,HumanEval/88,2,pass,1,1007,1007,1.0,3,,outputs\gpt-4.1\original\HumanEval_88__r2.md
+gpt-4.1,original,HumanEval/88,3,pass,1,1007,1007,1.0,3,,outputs\gpt-4.1\original\HumanEval_88__r3.md
+gpt-4.1,original,HumanEval/93,1,pass,1,1005,1005,1.0,5,,outputs\gpt-4.1\original\HumanEval_93__r1.md
+gpt-4.1,original,HumanEval/93,2,pass,1,1005,1005,1.0,5,,outputs\gpt-4.1\original\HumanEval_93__r2.md
+gpt-4.1,original,HumanEval/93,3,pass,1,1005,1005,1.0,6,,outputs\gpt-4.1\original\HumanEval_93__r3.md
+gpt-4.1,reviewed_ambiguous,HumanEval/105,1,fail,0,209,1004,0.2082,4,"wrong output for input [[2, 1, 1, 4, 5, 8, 2, 3]]: expected ['Eight', 'Five', 'Four', 'Three', 'Two', 'Two', 'One', 'One'], got ['Three', 'Two', 'Eight', 'Five', 'Four', 'One', 'One', 'Two']",outputs\gpt-4.1\reviewed_ambiguous\HumanEval_105__r1.md
+gpt-4.1,reviewed_ambiguous,HumanEval/105,2,fail,0,209,1004,0.2082,4,"wrong output for input [[2, 1, 1, 4, 5, 8, 2, 3]]: expected ['Eight', 'Five', 'Four', 'Three', 'Two', 'Two', 'One', 'One'], got ['Three', 'Two', 'Eight', 'Five', 'Four', 'One', 'One', 'Two']",outputs\gpt-4.1\reviewed_ambiguous\HumanEval_105__r2.md
+gpt-4.1,reviewed_ambiguous,HumanEval/105,3,fail,0,209,1004,0.2082,4,"wrong output for input [[2, 1, 1, 4, 5, 8, 2, 3]]: expected ['Eight', 'Five', 'Four', 'Three', 'Two', 'Two', 'One', 'One'], got ['Three', 'Two', 'Eight', 'Five', 'Four', 'One', 'One', 'Two']",outputs\gpt-4.1\reviewed_ambiguous\HumanEval_105__r3.md
+gpt-4.1,reviewed_ambiguous,HumanEval/109,1,pass,1,958,958,1.0,4,,outputs\gpt-4.1\reviewed_ambiguous\HumanEval_109__r1.md
+gpt-4.1,reviewed_ambiguous,HumanEval/109,2,pass,1,958,958,1.0,3,,outputs\gpt-4.1\reviewed_ambiguous\HumanEval_109__r2.md
+gpt-4.1,reviewed_ambiguous,HumanEval/109,3,pass,1,958,958,1.0,3,,outputs\gpt-4.1\reviewed_ambiguous\HumanEval_109__r3.md
+gpt-4.1,reviewed_ambiguous,HumanEval/112,1,pass,1,1006,1006,1.0,5,,outputs\gpt-4.1\reviewed_ambiguous\HumanEval_112__r1.md
+gpt-4.1,reviewed_ambiguous,HumanEval/112,2,pass,1,1006,1006,1.0,4,,outputs\gpt-4.1\reviewed_ambiguous\HumanEval_112__r2.md
+gpt-4.1,reviewed_ambiguous,HumanEval/112,3,pass,1,1006,1006,1.0,3,,outputs\gpt-4.1\reviewed_ambiguous\HumanEval_112__r3.md
+gpt-4.1,reviewed_ambiguous,HumanEval/122,1,fail,0,435,1005,0.4328,5,"wrong output for input [[11, 21, 3, 90, 5, 6, 7, 8, 9], 4]: expected 125, got 3",outputs\gpt-4.1\reviewed_ambiguous\HumanEval_122__r1.md
+gpt-4.1,reviewed_ambiguous,HumanEval/122,2,fail,0,435,1005,0.4328,5,"wrong output for input [[11, 21, 3, 90, 5, 6, 7, 8, 9], 4]: expected 125, got 3",outputs\gpt-4.1\reviewed_ambiguous\HumanEval_122__r2.md
+gpt-4.1,reviewed_ambiguous,HumanEval/122,3,fail,0,435,1005,0.4328,4,"wrong output for input [[11, 21, 3, 90, 5, 6, 7, 8, 9], 4]: expected 125, got 3",outputs\gpt-4.1\reviewed_ambiguous\HumanEval_122__r3.md
+gpt-4.1,reviewed_ambiguous,HumanEval/129,1,pass,1,199,199,1.0,7,,outputs\gpt-4.1\reviewed_ambiguous\HumanEval_129__r1.md
+gpt-4.1,reviewed_ambiguous,HumanEval/129,2,pass,1,199,199,1.0,7,,outputs\gpt-4.1\reviewed_ambiguous\HumanEval_129__r2.md
+gpt-4.1,reviewed_ambiguous,HumanEval/129,3,pass,1,199,199,1.0,7,,outputs\gpt-4.1\reviewed_ambiguous\HumanEval_129__r3.md
+gpt-4.1,reviewed_ambiguous,HumanEval/132,1,fail,0,123,1014,0.1213,5,"wrong output for input ['[[]][[']: expected True, got False",outputs\gpt-4.1\reviewed_ambiguous\HumanEval_132__r1.md
+gpt-4.1,reviewed_ambiguous,HumanEval/132,2,fail,0,123,1014,0.1213,5,"wrong output for input ['[[]][[']: expected True, got False",outputs\gpt-4.1\reviewed_ambiguous\HumanEval_132__r2.md
+gpt-4.1,reviewed_ambiguous,HumanEval/132,3,fail,0,123,1014,0.1213,5,"wrong output for input ['[[]][[']: expected True, got False",outputs\gpt-4.1\reviewed_ambiguous\HumanEval_132__r3.md
+gpt-4.1,reviewed_ambiguous,HumanEval/141,1,fail,0,972,1026,0.9474,6,"wrong output for input ['s1sdf3.asd']: expected 'No', got 'Yes'",outputs\gpt-4.1\reviewed_ambiguous\HumanEval_141__r1.md
+gpt-4.1,reviewed_ambiguous,HumanEval/141,2,fail,0,972,1026,0.9474,5,"wrong output for input ['s1sdf3.asd']: expected 'No', got 'Yes'",outputs\gpt-4.1\reviewed_ambiguous\HumanEval_141__r2.md
+gpt-4.1,reviewed_ambiguous,HumanEval/141,3,fail,0,972,1026,0.9474,5,"wrong output for input ['s1sdf3.asd']: expected 'No', got 'Yes'",outputs\gpt-4.1\reviewed_ambiguous\HumanEval_141__r3.md
+gpt-4.1,reviewed_ambiguous,HumanEval/149,1,fail,0,395,986,0.4006,4,"wrong output for input [['aaaa', 'bbbb', 'dd', 'cc']]: expected ['cc', 'dd', 'aaaa', 'bbbb'], got ['aaaa', 'bbbb', 'cc', 'dd']",outputs\gpt-4.1\reviewed_ambiguous\HumanEval_149__r1.md
+gpt-4.1,reviewed_ambiguous,HumanEval/149,2,fail,0,395,986,0.4006,4,"wrong output for input [['aaaa', 'bbbb', 'dd', 'cc']]: expected ['cc', 'dd', 'aaaa', 'bbbb'], got ['aaaa', 'bbbb', 'cc', 'dd']",outputs\gpt-4.1\reviewed_ambiguous\HumanEval_149__r2.md
+gpt-4.1,reviewed_ambiguous,HumanEval/149,3,fail,0,395,986,0.4006,4,"wrong output for input [['aaaa', 'bbbb', 'dd', 'cc']]: expected ['cc', 'dd', 'aaaa', 'bbbb'], got ['aaaa', 'bbbb', 'cc', 'dd']",outputs\gpt-4.1\reviewed_ambiguous\HumanEval_149__r3.md
+gpt-4.1,reviewed_ambiguous,HumanEval/40,1,fail,0,931,988,0.9423,4,"wrong output for input [[1, 3, -2, 1]]: expected True, got False",outputs\gpt-4.1\reviewed_ambiguous\HumanEval_40__r1.md
+gpt-4.1,reviewed_ambiguous,HumanEval/40,2,fail,0,931,988,0.9423,4,"wrong output for input [[1, 3, -2, 1]]: expected True, got False",outputs\gpt-4.1\reviewed_ambiguous\HumanEval_40__r2.md
+gpt-4.1,reviewed_ambiguous,HumanEval/40,3,fail,0,931,988,0.9423,4,"wrong output for input [[1, 3, -2, 1]]: expected True, got False",outputs\gpt-4.1\reviewed_ambiguous\HumanEval_40__r3.md
+gpt-4.1,reviewed_ambiguous,HumanEval/66,1,pass,1,1008,1008,1.0,3,,outputs\gpt-4.1\reviewed_ambiguous\HumanEval_66__r1.md
+gpt-4.1,reviewed_ambiguous,HumanEval/66,2,pass,1,1008,1008,1.0,3,,outputs\gpt-4.1\reviewed_ambiguous\HumanEval_66__r2.md
+gpt-4.1,reviewed_ambiguous,HumanEval/66,3,pass,1,1008,1008,1.0,3,,outputs\gpt-4.1\reviewed_ambiguous\HumanEval_66__r3.md
+gpt-4.1,reviewed_ambiguous,HumanEval/67,1,fail,0,324,348,0.931,4,"ValueError: Input string does not match the required format. (input ['03 apples and 7 oranges', 19])",outputs\gpt-4.1\reviewed_ambiguous\HumanEval_67__r1.md
+gpt-4.1,reviewed_ambiguous,HumanEval/67,2,fail,0,324,348,0.931,6,"ValueError: Input string does not match the required format. (input ['03 apples and 7 oranges', 19])",outputs\gpt-4.1\reviewed_ambiguous\HumanEval_67__r2.md
+gpt-4.1,reviewed_ambiguous,HumanEval/67,3,fail,0,324,348,0.931,6,"ValueError: Input string does not match the required format. (input ['03 apples and 7 oranges', 19])",outputs\gpt-4.1\reviewed_ambiguous\HumanEval_67__r3.md
+gpt-4.1,reviewed_ambiguous,HumanEval/75,1,pass,1,97,97,1.0,5,,outputs\gpt-4.1\reviewed_ambiguous\HumanEval_75__r1.md
+gpt-4.1,reviewed_ambiguous,HumanEval/75,2,pass,1,97,97,1.0,5,,outputs\gpt-4.1\reviewed_ambiguous\HumanEval_75__r2.md
+gpt-4.1,reviewed_ambiguous,HumanEval/75,3,pass,1,97,97,1.0,5,,outputs\gpt-4.1\reviewed_ambiguous\HumanEval_75__r3.md
+gpt-4.1,reviewed_ambiguous,HumanEval/78,1,pass,1,1013,1013,1.0,4,,outputs\gpt-4.1\reviewed_ambiguous\HumanEval_78__r1.md
+gpt-4.1,reviewed_ambiguous,HumanEval/78,2,pass,1,1013,1013,1.0,4,,outputs\gpt-4.1\reviewed_ambiguous\HumanEval_78__r2.md
+gpt-4.1,reviewed_ambiguous,HumanEval/78,3,pass,1,1013,1013,1.0,4,,outputs\gpt-4.1\reviewed_ambiguous\HumanEval_78__r3.md
+gpt-4.1,reviewed_ambiguous,HumanEval/88,1,pass,1,1007,1007,1.0,4,,outputs\gpt-4.1\reviewed_ambiguous\HumanEval_88__r1.md
+gpt-4.1,reviewed_ambiguous,HumanEval/88,2,pass,1,1007,1007,1.0,4,,outputs\gpt-4.1\reviewed_ambiguous\HumanEval_88__r2.md
+gpt-4.1,reviewed_ambiguous,HumanEval/88,3,pass,1,1007,1007,1.0,4,,outputs\gpt-4.1\reviewed_ambiguous\HumanEval_88__r3.md
+gpt-4.1,reviewed_ambiguous,HumanEval/93,1,pass,1,1005,1005,1.0,5,,outputs\gpt-4.1\reviewed_ambiguous\HumanEval_93__r1.md
+gpt-4.1,reviewed_ambiguous,HumanEval/93,2,pass,1,1005,1005,1.0,5,,outputs\gpt-4.1\reviewed_ambiguous\HumanEval_93__r2.md
+gpt-4.1,reviewed_ambiguous,HumanEval/93,3,pass,1,1005,1005,1.0,5,,outputs\gpt-4.1\reviewed_ambiguous\HumanEval_93__r3.md
+gpt-4.1,reviewed_incomplete,HumanEval/105,1,fail,0,174,1004,0.1733,4,"ValueError: All elements must be integers between 1 and 9 inclusive. (input [[1, -1, 55]])",outputs\gpt-4.1\reviewed_incomplete\HumanEval_105__r1.md
+gpt-4.1,reviewed_incomplete,HumanEval/105,2,fail,0,174,1004,0.1733,5,"ValueError: All elements must be integers between 1 and 9 inclusive. (input [[1, -1, 55]])",outputs\gpt-4.1\reviewed_incomplete\HumanEval_105__r2.md
+gpt-4.1,reviewed_incomplete,HumanEval/105,3,fail,0,174,1004,0.1733,5,"ValueError: All elements must be integers between 1 and 9 inclusive. (input [[1, -1, 55]])",outputs\gpt-4.1\reviewed_incomplete\HumanEval_105__r3.md
+gpt-4.1,reviewed_incomplete,HumanEval/109,1,pass,1,958,958,1.0,2,,outputs\gpt-4.1\reviewed_incomplete\HumanEval_109__r1.md
+gpt-4.1,reviewed_incomplete,HumanEval/109,2,pass,1,958,958,1.0,2,,outputs\gpt-4.1\reviewed_incomplete\HumanEval_109__r2.md
+gpt-4.1,reviewed_incomplete,HumanEval/109,3,pass,1,958,958,1.0,2,,outputs\gpt-4.1\reviewed_incomplete\HumanEval_109__r3.md
+gpt-4.1,reviewed_incomplete,HumanEval/112,1,pass,1,1006,1006,1.0,4,,outputs\gpt-4.1\reviewed_incomplete\HumanEval_112__r1.md
+gpt-4.1,reviewed_incomplete,HumanEval/112,2,pass,1,1006,1006,1.0,4,,outputs\gpt-4.1\reviewed_incomplete\HumanEval_112__r2.md
+gpt-4.1,reviewed_incomplete,HumanEval/112,3,pass,1,1006,1006,1.0,4,,outputs\gpt-4.1\reviewed_incomplete\HumanEval_112__r3.md
+gpt-4.1,reviewed_incomplete,HumanEval/122,1,pass,1,1005,1005,1.0,3,,outputs\gpt-4.1\reviewed_incomplete\HumanEval_122__r1.md
+gpt-4.1,reviewed_incomplete,HumanEval/122,2,pass,1,1005,1005,1.0,3,,outputs\gpt-4.1\reviewed_incomplete\HumanEval_122__r2.md
+gpt-4.1,reviewed_incomplete,HumanEval/122,3,pass,1,1005,1005,1.0,3,,outputs\gpt-4.1\reviewed_incomplete\HumanEval_122__r3.md
+gpt-4.1,reviewed_incomplete,HumanEval/129,1,pass,1,199,199,1.0,4,,outputs\gpt-4.1\reviewed_incomplete\HumanEval_129__r1.md
+gpt-4.1,reviewed_incomplete,HumanEval/129,2,pass,1,199,199,1.0,4,,outputs\gpt-4.1\reviewed_incomplete\HumanEval_129__r2.md
+gpt-4.1,reviewed_incomplete,HumanEval/129,3,pass,1,199,199,1.0,4,,outputs\gpt-4.1\reviewed_incomplete\HumanEval_129__r3.md
+gpt-4.1,reviewed_incomplete,HumanEval/132,1,fail,0,956,1014,0.9428,4,"wrong output for input ['[]]]]]]][[[[[]']: expected False, got True",outputs\gpt-4.1\reviewed_incomplete\HumanEval_132__r1.md
+gpt-4.1,reviewed_incomplete,HumanEval/132,2,fail,0,956,1014,0.9428,4,"wrong output for input ['[]]]]]]][[[[[]']: expected False, got True",outputs\gpt-4.1\reviewed_incomplete\HumanEval_132__r2.md
+gpt-4.1,reviewed_incomplete,HumanEval/132,3,fail,0,956,1014,0.9428,4,"wrong output for input ['[]]]]]]][[[[[]']: expected False, got True",outputs\gpt-4.1\reviewed_incomplete\HumanEval_132__r3.md
+gpt-4.1,reviewed_incomplete,HumanEval/141,1,fail,0,1019,1026,0.9932,4,"wrong output for input ['His12FILE94.exe']: expected 'No', got 'Yes'",outputs\gpt-4.1\reviewed_incomplete\HumanEval_141__r1.md
+gpt-4.1,reviewed_incomplete,HumanEval/141,2,fail,0,1019,1026,0.9932,4,"wrong output for input ['His12FILE94.exe']: expected 'No', got 'Yes'",outputs\gpt-4.1\reviewed_incomplete\HumanEval_141__r2.md
+gpt-4.1,reviewed_incomplete,HumanEval/141,3,fail,0,1019,1026,0.9932,4,"wrong output for input ['His12FILE94.exe']: expected 'No', got 'Yes'",outputs\gpt-4.1\reviewed_incomplete\HumanEval_141__r3.md
+gpt-4.1,reviewed_incomplete,HumanEval/149,1,fail,0,9,986,0.0091,5,"wrong output for input [['aa', 'a', 'aaa']]: expected ['aa'], got ['a', 'aa', 'aaa']",outputs\gpt-4.1\reviewed_incomplete\HumanEval_149__r1.md
+gpt-4.1,reviewed_incomplete,HumanEval/149,2,fail,0,9,986,0.0091,5,"wrong output for input [['aa', 'a', 'aaa']]: expected ['aa'], got ['a', 'aa', 'aaa']",outputs\gpt-4.1\reviewed_incomplete\HumanEval_149__r2.md
+gpt-4.1,reviewed_incomplete,HumanEval/149,3,fail,0,9,986,0.0091,5,"wrong output for input [['aa', 'a', 'aaa']]: expected ['aa'], got ['a', 'aa', 'aaa']",outputs\gpt-4.1\reviewed_incomplete\HumanEval_149__r3.md
+gpt-4.1,reviewed_incomplete,HumanEval/40,1,fail,0,434,988,0.4393,3,"wrong output for input [[1, 3, 5, -1]]: expected False, got True",outputs\gpt-4.1\reviewed_incomplete\HumanEval_40__r1.md
+gpt-4.1,reviewed_incomplete,HumanEval/40,2,fail,0,434,988,0.4393,4,"wrong output for input [[1, 3, 5, -1]]: expected False, got True",outputs\gpt-4.1\reviewed_incomplete\HumanEval_40__r2.md
+gpt-4.1,reviewed_incomplete,HumanEval/40,3,fail,0,434,988,0.4393,4,"wrong output for input [[1, 3, 5, -1]]: expected False, got True",outputs\gpt-4.1\reviewed_incomplete\HumanEval_40__r3.md
+gpt-4.1,reviewed_incomplete,HumanEval/66,1,pass,1,1008,1008,1.0,2,,outputs\gpt-4.1\reviewed_incomplete\HumanEval_66__r1.md
+gpt-4.1,reviewed_incomplete,HumanEval/66,2,pass,1,1008,1008,1.0,2,,outputs\gpt-4.1\reviewed_incomplete\HumanEval_66__r2.md
+gpt-4.1,reviewed_incomplete,HumanEval/66,3,pass,1,1008,1008,1.0,2,,outputs\gpt-4.1\reviewed_incomplete\HumanEval_66__r3.md
+gpt-4.1,reviewed_incomplete,HumanEval/67,1,pass,1,348,348,1.0,4,,outputs\gpt-4.1\reviewed_incomplete\HumanEval_67__r1.md
+gpt-4.1,reviewed_incomplete,HumanEval/67,2,pass,1,348,348,1.0,4,,outputs\gpt-4.1\reviewed_incomplete\HumanEval_67__r2.md
+gpt-4.1,reviewed_incomplete,HumanEval/67,3,pass,1,348,348,1.0,3,,outputs\gpt-4.1\reviewed_incomplete\HumanEval_67__r3.md
+gpt-4.1,reviewed_incomplete,HumanEval/75,1,pass,1,97,97,1.0,4,,outputs\gpt-4.1\reviewed_incomplete\HumanEval_75__r1.md
+gpt-4.1,reviewed_incomplete,HumanEval/75,2,pass,1,97,97,1.0,4,,outputs\gpt-4.1\reviewed_incomplete\HumanEval_75__r2.md
+gpt-4.1,reviewed_incomplete,HumanEval/75,3,pass,1,97,97,1.0,4,,outputs\gpt-4.1\reviewed_incomplete\HumanEval_75__r3.md
+gpt-4.1,reviewed_incomplete,HumanEval/78,1,fail,0,33,1013,0.0326,4,"wrong output for input ['AB']: expected 1, got 2",outputs\gpt-4.1\reviewed_incomplete\HumanEval_78__r1.md
+gpt-4.1,reviewed_incomplete,HumanEval/78,2,fail,0,33,1013,0.0326,4,"wrong output for input ['AB']: expected 1, got 2",outputs\gpt-4.1\reviewed_incomplete\HumanEval_78__r2.md
+gpt-4.1,reviewed_incomplete,HumanEval/78,3,fail,0,33,1013,0.0326,4,"wrong output for input ['AB']: expected 1, got 2",outputs\gpt-4.1\reviewed_incomplete\HumanEval_78__r3.md
+gpt-4.1,reviewed_incomplete,HumanEval/88,1,fail,0,495,1007,0.4916,3,"wrong output for input [[2, 4, 3, 0, 1, 5, 6]]: expected [6, 5, 4, 3, 2, 1, 0], got [2, 4, 3, 0, 1, 5, 6]",outputs\gpt-4.1\reviewed_incomplete\HumanEval_88__r1.md
+gpt-4.1,reviewed_incomplete,HumanEval/88,2,fail,0,495,1007,0.4916,7,"wrong output for input [[2, 4, 3, 0, 1, 5, 6]]: expected [6, 5, 4, 3, 2, 1, 0], got [2, 4, 3, 0, 1, 5, 6]",outputs\gpt-4.1\reviewed_incomplete\HumanEval_88__r2.md
+gpt-4.1,reviewed_incomplete,HumanEval/88,3,fail,0,495,1007,0.4916,7,"wrong output for input [[2, 4, 3, 0, 1, 5, 6]]: expected [6, 5, 4, 3, 2, 1, 0], got [2, 4, 3, 0, 1, 5, 6]",outputs\gpt-4.1\reviewed_incomplete\HumanEval_88__r3.md
+gpt-4.1,reviewed_incomplete,HumanEval/93,1,fail,0,1,1005,0.001,5,"wrong output for input ['TEST']: expected 'tgst', got 'TGST'",outputs\gpt-4.1\reviewed_incomplete\HumanEval_93__r1.md
+gpt-4.1,reviewed_incomplete,HumanEval/93,2,fail,0,1,1005,0.001,5,"wrong output for input ['TEST']: expected 'tgst', got 'TGST'",outputs\gpt-4.1\reviewed_incomplete\HumanEval_93__r2.md
+gpt-4.1,reviewed_incomplete,HumanEval/93,3,fail,0,1,1005,0.001,5,"wrong output for input ['TEST']: expected 'tgst', got 'TGST'",outputs\gpt-4.1\reviewed_incomplete\HumanEval_93__r3.md
+gpt-4.1-mini,ambiguous,HumanEval/105,1,fail,0,209,1004,0.2082,4,"wrong output for input [[2, 1, 1, 4, 5, 8, 2, 3]]: expected ['Eight', 'Five', 'Four', 'Three', 'Two', 'Two', 'One', 'One'], got ['Three', 'Two', 'Eight', 'Five', 'Four', 'One', 'One', 'Two']",outputs\gpt-4.1-mini\ambiguous\HumanEval_105__r1.md
+gpt-4.1-mini,ambiguous,HumanEval/105,2,fail,0,209,1004,0.2082,4,"wrong output for input [[2, 1, 1, 4, 5, 8, 2, 3]]: expected ['Eight', 'Five', 'Four', 'Three', 'Two', 'Two', 'One', 'One'], got ['Three', 'Two', 'Eight', 'Five', 'Four', 'One', 'One', 'Two']",outputs\gpt-4.1-mini\ambiguous\HumanEval_105__r2.md
+gpt-4.1-mini,ambiguous,HumanEval/105,3,fail,0,209,1004,0.2082,3,"wrong output for input [[2, 1, 1, 4, 5, 8, 2, 3]]: expected ['Eight', 'Five', 'Four', 'Three', 'Two', 'Two', 'One', 'One'], got ['Three', 'Two', 'Eight', 'Five', 'Four', 'One', 'One', 'Two']",outputs\gpt-4.1-mini\ambiguous\HumanEval_105__r3.md
+gpt-4.1-mini,ambiguous,HumanEval/109,1,pass,1,958,958,1.0,3,,outputs\gpt-4.1-mini\ambiguous\HumanEval_109__r1.md
+gpt-4.1-mini,ambiguous,HumanEval/109,2,pass,1,958,958,1.0,3,,outputs\gpt-4.1-mini\ambiguous\HumanEval_109__r2.md
+gpt-4.1-mini,ambiguous,HumanEval/109,3,pass,1,958,958,1.0,3,,outputs\gpt-4.1-mini\ambiguous\HumanEval_109__r3.md
+gpt-4.1-mini,ambiguous,HumanEval/112,1,pass,1,1006,1006,1.0,3,,outputs\gpt-4.1-mini\ambiguous\HumanEval_112__r1.md
+gpt-4.1-mini,ambiguous,HumanEval/112,2,pass,1,1006,1006,1.0,4,,outputs\gpt-4.1-mini\ambiguous\HumanEval_112__r2.md
+gpt-4.1-mini,ambiguous,HumanEval/112,3,pass,1,1006,1006,1.0,4,,outputs\gpt-4.1-mini\ambiguous\HumanEval_112__r3.md
+gpt-4.1-mini,ambiguous,HumanEval/122,1,fail,0,75,1005,0.0746,2,"wrong output for input [[1, -2, -3, 41, 57, 76, 87, 88, 99], 3]: expected -4, got -5",outputs\gpt-4.1-mini\ambiguous\HumanEval_122__r1.md
+gpt-4.1-mini,ambiguous,HumanEval/122,2,fail,0,75,1005,0.0746,2,"wrong output for input [[1, -2, -3, 41, 57, 76, 87, 88, 99], 3]: expected -4, got -5",outputs\gpt-4.1-mini\ambiguous\HumanEval_122__r2.md
+gpt-4.1-mini,ambiguous,HumanEval/122,3,fail,0,75,1005,0.0746,2,"wrong output for input [[1, -2, -3, 41, 57, 76, 87, 88, 99], 3]: expected -4, got -5",outputs\gpt-4.1-mini\ambiguous\HumanEval_122__r3.md
+gpt-4.1-mini,ambiguous,HumanEval/129,1,pass,1,199,199,1.0,8,,outputs\gpt-4.1-mini\ambiguous\HumanEval_129__r1.md
+gpt-4.1-mini,ambiguous,HumanEval/129,2,pass,1,199,199,1.0,8,,outputs\gpt-4.1-mini\ambiguous\HumanEval_129__r2.md
+gpt-4.1-mini,ambiguous,HumanEval/129,3,pass,1,199,199,1.0,7,,outputs\gpt-4.1-mini\ambiguous\HumanEval_129__r3.md
+gpt-4.1-mini,ambiguous,HumanEval/132,1,fail,0,968,1014,0.9546,3,"wrong output for input ['[[]']: expected False, got True",outputs\gpt-4.1-mini\ambiguous\HumanEval_132__r1.md
+gpt-4.1-mini,ambiguous,HumanEval/132,2,fail,0,968,1014,0.9546,3,"wrong output for input ['[[]']: expected False, got True",outputs\gpt-4.1-mini\ambiguous\HumanEval_132__r2.md
+gpt-4.1-mini,ambiguous,HumanEval/132,3,fail,0,968,1014,0.9546,3,"wrong output for input ['[[]']: expected False, got True",outputs\gpt-4.1-mini\ambiguous\HumanEval_132__r3.md
+gpt-4.1-mini,ambiguous,HumanEval/141,1,fail,0,963,1026,0.9386,3,"wrong output for input ['s1sdf3.asd']: expected 'No', got 'Yes'",outputs\gpt-4.1-mini\ambiguous\HumanEval_141__r1.md
+gpt-4.1-mini,ambiguous,HumanEval/141,2,fail,0,963,1026,0.9386,3,"wrong output for input ['s1sdf3.asd']: expected 'No', got 'Yes'",outputs\gpt-4.1-mini\ambiguous\HumanEval_141__r2.md
+gpt-4.1-mini,ambiguous,HumanEval/141,3,fail,0,963,1026,0.9386,3,"wrong output for input ['s1sdf3.asd']: expected 'No', got 'Yes'",outputs\gpt-4.1-mini\ambiguous\HumanEval_141__r3.md
+gpt-4.1-mini,ambiguous,HumanEval/149,1,fail,0,395,986,0.4006,3,"wrong output for input [['aaaa', 'bbbb', 'dd', 'cc']]: expected ['cc', 'dd', 'aaaa', 'bbbb'], got ['aaaa', 'bbbb', 'cc', 'dd']",outputs\gpt-4.1-mini\ambiguous\HumanEval_149__r1.md
+gpt-4.1-mini,ambiguous,HumanEval/149,2,fail,0,395,986,0.4006,3,"wrong output for input [['aaaa', 'bbbb', 'dd', 'cc']]: expected ['cc', 'dd', 'aaaa', 'bbbb'], got ['aaaa', 'bbbb', 'cc', 'dd']",outputs\gpt-4.1-mini\ambiguous\HumanEval_149__r2.md
+gpt-4.1-mini,ambiguous,HumanEval/149,3,fail,0,395,986,0.4006,3,"wrong output for input [['aaaa', 'bbbb', 'dd', 'cc']]: expected ['cc', 'dd', 'aaaa', 'bbbb'], got ['aaaa', 'bbbb', 'cc', 'dd']",outputs\gpt-4.1-mini\ambiguous\HumanEval_149__r3.md
+gpt-4.1-mini,ambiguous,HumanEval/40,1,fail,0,931,988,0.9423,2,"wrong output for input [[1, 3, -2, 1]]: expected True, got False",outputs\gpt-4.1-mini\ambiguous\HumanEval_40__r1.md
+gpt-4.1-mini,ambiguous,HumanEval/40,2,pass,1,988,988,1.0,2,,outputs\gpt-4.1-mini\ambiguous\HumanEval_40__r2.md
+gpt-4.1-mini,ambiguous,HumanEval/40,3,fail,0,931,988,0.9423,2,"wrong output for input [[1, 3, -2, 1]]: expected True, got False",outputs\gpt-4.1-mini\ambiguous\HumanEval_40__r3.md
+gpt-4.1-mini,ambiguous,HumanEval/66,1,fail,0,67,1008,0.0665,1,"wrong output for input ['abAB']: expected 131, got 3",outputs\gpt-4.1-mini\ambiguous\HumanEval_66__r1.md
+gpt-4.1-mini,ambiguous,HumanEval/66,2,fail,0,67,1008,0.0665,1,"wrong output for input ['abAB']: expected 131, got 3",outputs\gpt-4.1-mini\ambiguous\HumanEval_66__r2.md
+gpt-4.1-mini,ambiguous,HumanEval/66,3,fail,0,67,1008,0.0665,1,"wrong output for input ['abAB']: expected 131, got 3",outputs\gpt-4.1-mini\ambiguous\HumanEval_66__r3.md
+gpt-4.1-mini,ambiguous,HumanEval/67,1,pass,1,348,348,1.0,4,,outputs\gpt-4.1-mini\ambiguous\HumanEval_67__r1.md
+gpt-4.1-mini,ambiguous,HumanEval/67,2,fail,0,0,348,0.0,4,"ValueError: invalid literal for int() with base 10: 'oranges' (input ['5 apples and 6 oranges', 19])",outputs\gpt-4.1-mini\ambiguous\HumanEval_67__r2.md
+gpt-4.1-mini,ambiguous,HumanEval/67,3,fail,0,0,348,0.0,4,"ValueError: invalid literal for int() with base 10: 'oranges' (input ['5 apples and 6 oranges', 19])",outputs\gpt-4.1-mini\ambiguous\HumanEval_67__r3.md
+gpt-4.1-mini,ambiguous,HumanEval/75,1,pass,1,97,97,1.0,4,,outputs\gpt-4.1-mini\ambiguous\HumanEval_75__r1.md
+gpt-4.1-mini,ambiguous,HumanEval/75,2,pass,1,97,97,1.0,4,,outputs\gpt-4.1-mini\ambiguous\HumanEval_75__r2.md
+gpt-4.1-mini,ambiguous,HumanEval/75,3,pass,1,97,97,1.0,4,,outputs\gpt-4.1-mini\ambiguous\HumanEval_75__r3.md
+gpt-4.1-mini,ambiguous,HumanEval/78,1,fail,0,99,1013,0.0977,3,"wrong output for input ['AB']: expected 1, got 0",outputs\gpt-4.1-mini\ambiguous\HumanEval_78__r1.md
+gpt-4.1-mini,ambiguous,HumanEval/78,2,fail,0,99,1013,0.0977,2,"wrong output for input ['AB']: expected 1, got 0",outputs\gpt-4.1-mini\ambiguous\HumanEval_78__r2.md
+gpt-4.1-mini,ambiguous,HumanEval/78,3,fail,0,99,1013,0.0977,2,"wrong output for input ['AB']: expected 1, got 0",outputs\gpt-4.1-mini\ambiguous\HumanEval_78__r3.md
+gpt-4.1-mini,ambiguous,HumanEval/88,1,pass,1,1007,1007,1.0,4,,outputs\gpt-4.1-mini\ambiguous\HumanEval_88__r1.md
+gpt-4.1-mini,ambiguous,HumanEval/88,2,pass,1,1007,1007,1.0,4,,outputs\gpt-4.1-mini\ambiguous\HumanEval_88__r2.md
+gpt-4.1-mini,ambiguous,HumanEval/88,3,pass,1,1007,1007,1.0,4,,outputs\gpt-4.1-mini\ambiguous\HumanEval_88__r3.md
+gpt-4.1-mini,ambiguous,HumanEval/93,1,pass,1,1005,1005,1.0,5,,outputs\gpt-4.1-mini\ambiguous\HumanEval_93__r1.md
+gpt-4.1-mini,ambiguous,HumanEval/93,2,pass,1,1005,1005,1.0,5,,outputs\gpt-4.1-mini\ambiguous\HumanEval_93__r2.md
+gpt-4.1-mini,ambiguous,HumanEval/93,3,pass,1,1005,1005,1.0,5,,outputs\gpt-4.1-mini\ambiguous\HumanEval_93__r3.md
+gpt-4.1-mini,high,HumanEval/105,1,pass,1,1004,1004,1.0,3,,outputs\gpt-4.1-mini\high\HumanEval_105__r1.md
+gpt-4.1-mini,high,HumanEval/105,2,pass,1,1004,1004,1.0,3,,outputs\gpt-4.1-mini\high\HumanEval_105__r2.md
+gpt-4.1-mini,high,HumanEval/105,3,pass,1,1004,1004,1.0,3,,outputs\gpt-4.1-mini\high\HumanEval_105__r3.md
+gpt-4.1-mini,high,HumanEval/109,1,pass,1,958,958,1.0,2,,outputs\gpt-4.1-mini\high\HumanEval_109__r1.md
+gpt-4.1-mini,high,HumanEval/109,2,pass,1,958,958,1.0,2,,outputs\gpt-4.1-mini\high\HumanEval_109__r2.md
+gpt-4.1-mini,high,HumanEval/109,3,pass,1,958,958,1.0,2,,outputs\gpt-4.1-mini\high\HumanEval_109__r3.md
+gpt-4.1-mini,high,HumanEval/112,1,pass,1,1006,1006,1.0,2,,outputs\gpt-4.1-mini\high\HumanEval_112__r1.md
+gpt-4.1-mini,high,HumanEval/112,2,pass,1,1006,1006,1.0,3,,outputs\gpt-4.1-mini\high\HumanEval_112__r2.md
+gpt-4.1-mini,high,HumanEval/112,3,pass,1,1006,1006,1.0,3,,outputs\gpt-4.1-mini\high\HumanEval_112__r3.md
+gpt-4.1-mini,high,HumanEval/122,1,pass,1,1005,1005,1.0,2,,outputs\gpt-4.1-mini\high\HumanEval_122__r1.md
+gpt-4.1-mini,high,HumanEval/122,2,pass,1,1005,1005,1.0,2,,outputs\gpt-4.1-mini\high\HumanEval_122__r2.md
+gpt-4.1-mini,high,HumanEval/122,3,pass,1,1005,1005,1.0,2,,outputs\gpt-4.1-mini\high\HumanEval_122__r3.md
+gpt-4.1-mini,high,HumanEval/129,1,pass,1,199,199,1.0,7,,outputs\gpt-4.1-mini\high\HumanEval_129__r1.md
+gpt-4.1-mini,high,HumanEval/129,2,pass,1,199,199,1.0,9,,outputs\gpt-4.1-mini\high\HumanEval_129__r2.md
+gpt-4.1-mini,high,HumanEval/129,3,pass,1,199,199,1.0,8,,outputs\gpt-4.1-mini\high\HumanEval_129__r3.md
+gpt-4.1-mini,high,HumanEval/132,1,pass,1,1014,1014,1.0,3,,outputs\gpt-4.1-mini\high\HumanEval_132__r1.md
+gpt-4.1-mini,high,HumanEval/132,2,pass,1,1014,1014,1.0,2,,outputs\gpt-4.1-mini\high\HumanEval_132__r2.md
+gpt-4.1-mini,high,HumanEval/132,3,pass,1,1014,1014,1.0,2,,outputs\gpt-4.1-mini\high\HumanEval_132__r3.md
+gpt-4.1-mini,high,HumanEval/141,1,pass,1,1026,1026,1.0,5,,outputs\gpt-4.1-mini\high\HumanEval_141__r1.md
+gpt-4.1-mini,high,HumanEval/141,2,pass,1,1026,1026,1.0,5,,outputs\gpt-4.1-mini\high\HumanEval_141__r2.md
+gpt-4.1-mini,high,HumanEval/141,3,pass,1,1026,1026,1.0,5,,outputs\gpt-4.1-mini\high\HumanEval_141__r3.md
+gpt-4.1-mini,high,HumanEval/149,1,pass,1,986,986,1.0,4,,outputs\gpt-4.1-mini\high\HumanEval_149__r1.md
+gpt-4.1-mini,high,HumanEval/149,2,pass,1,986,986,1.0,4,,outputs\gpt-4.1-mini\high\HumanEval_149__r2.md
+gpt-4.1-mini,high,HumanEval/149,3,pass,1,986,986,1.0,4,,outputs\gpt-4.1-mini\high\HumanEval_149__r3.md
+gpt-4.1-mini,high,HumanEval/40,1,pass,1,988,988,1.0,2,,outputs\gpt-4.1-mini\high\HumanEval_40__r1.md
+gpt-4.1-mini,high,HumanEval/40,2,pass,1,988,988,1.0,2,,outputs\gpt-4.1-mini\high\HumanEval_40__r2.md
+gpt-4.1-mini,high,HumanEval/40,3,pass,1,988,988,1.0,2,,outputs\gpt-4.1-mini\high\HumanEval_40__r3.md
+gpt-4.1-mini,high,HumanEval/66,1,pass,1,1008,1008,1.0,2,,outputs\gpt-4.1-mini\high\HumanEval_66__r1.md
+gpt-4.1-mini,high,HumanEval/66,2,pass,1,1008,1008,1.0,2,,outputs\gpt-4.1-mini\high\HumanEval_66__r2.md
+gpt-4.1-mini,high,HumanEval/66,3,pass,1,1008,1008,1.0,2,,outputs\gpt-4.1-mini\high\HumanEval_66__r3.md
+gpt-4.1-mini,high,HumanEval/67,1,fail,0,0,348,0.0,3,"ValueError: invalid literal for int() with base 10: 'oranges' (input ['5 apples and 6 oranges', 19])",outputs\gpt-4.1-mini\high\HumanEval_67__r1.md
+gpt-4.1-mini,high,HumanEval/67,2,pass,1,348,348,1.0,2,,outputs\gpt-4.1-mini\high\HumanEval_67__r2.md
+gpt-4.1-mini,high,HumanEval/67,3,pass,1,348,348,1.0,3,,outputs\gpt-4.1-mini\high\HumanEval_67__r3.md
+gpt-4.1-mini,high,HumanEval/75,1,pass,1,97,97,1.0,3,,outputs\gpt-4.1-mini\high\HumanEval_75__r1.md
+gpt-4.1-mini,high,HumanEval/75,2,pass,1,97,97,1.0,3,,outputs\gpt-4.1-mini\high\HumanEval_75__r2.md
+gpt-4.1-mini,high,HumanEval/75,3,pass,1,97,97,1.0,3,,outputs\gpt-4.1-mini\high\HumanEval_75__r3.md
+gpt-4.1-mini,high,HumanEval/78,1,pass,1,1013,1013,1.0,2,,outputs\gpt-4.1-mini\high\HumanEval_78__r1.md
+gpt-4.1-mini,high,HumanEval/78,2,pass,1,1013,1013,1.0,2,,outputs\gpt-4.1-mini\high\HumanEval_78__r2.md
+gpt-4.1-mini,high,HumanEval/78,3,pass,1,1013,1013,1.0,2,,outputs\gpt-4.1-mini\high\HumanEval_78__r3.md
+gpt-4.1-mini,high,HumanEval/88,1,pass,1,1007,1007,1.0,3,,outputs\gpt-4.1-mini\high\HumanEval_88__r1.md
+gpt-4.1-mini,high,HumanEval/88,2,pass,1,1007,1007,1.0,3,,outputs\gpt-4.1-mini\high\HumanEval_88__r2.md
+gpt-4.1-mini,high,HumanEval/88,3,pass,1,1007,1007,1.0,3,,outputs\gpt-4.1-mini\high\HumanEval_88__r3.md
+gpt-4.1-mini,high,HumanEval/93,1,pass,1,1005,1005,1.0,5,,outputs\gpt-4.1-mini\high\HumanEval_93__r1.md
+gpt-4.1-mini,high,HumanEval/93,2,pass,1,1005,1005,1.0,5,,outputs\gpt-4.1-mini\high\HumanEval_93__r2.md
+gpt-4.1-mini,high,HumanEval/93,3,pass,1,1005,1005,1.0,5,,outputs\gpt-4.1-mini\high\HumanEval_93__r3.md
+gpt-4.1-mini,incomplete,HumanEval/105,1,pass,1,1004,1004,1.0,3,,outputs\gpt-4.1-mini\incomplete\HumanEval_105__r1.md
+gpt-4.1-mini,incomplete,HumanEval/105,2,pass,1,1004,1004,1.0,3,,outputs\gpt-4.1-mini\incomplete\HumanEval_105__r2.md
+gpt-4.1-mini,incomplete,HumanEval/105,3,pass,1,1004,1004,1.0,2,,outputs\gpt-4.1-mini\incomplete\HumanEval_105__r3.md
+gpt-4.1-mini,incomplete,HumanEval/109,1,fail,0,842,958,0.8789,1,"wrong output for input [[3, 4, 5, 1, 2]]: expected True, got False",outputs\gpt-4.1-mini\incomplete\HumanEval_109__r1.md
+gpt-4.1-mini,incomplete,HumanEval/109,2,fail,0,842,958,0.8789,1,"wrong output for input [[3, 4, 5, 1, 2]]: expected True, got False",outputs\gpt-4.1-mini\incomplete\HumanEval_109__r2.md
+gpt-4.1-mini,incomplete,HumanEval/109,3,fail,0,842,958,0.8789,1,"wrong output for input [[3, 4, 5, 1, 2]]: expected True, got False",outputs\gpt-4.1-mini\incomplete\HumanEval_109__r3.md
+gpt-4.1-mini,incomplete,HumanEval/112,1,fail,0,0,1006,0.0,3,"wrong output for input ['abcde', 'ae']: expected ('bcd', False), got False",outputs\gpt-4.1-mini\incomplete\HumanEval_112__r1.md
+gpt-4.1-mini,incomplete,HumanEval/112,2,fail,0,0,1006,0.0,2,"wrong output for input ['abcde', 'ae']: expected ('bcd', False), got False",outputs\gpt-4.1-mini\incomplete\HumanEval_112__r2.md
+gpt-4.1-mini,incomplete,HumanEval/112,3,fail,0,0,1006,0.0,3,"wrong output for input ['abcde', 'ae']: expected ('bcd', False), got False",outputs\gpt-4.1-mini\incomplete\HumanEval_112__r3.md
+gpt-4.1-mini,incomplete,HumanEval/122,1,fail,0,430,1005,0.4279,2,"wrong output for input [[1, -2, -3, 41, 57, 76, 87, 88, 99], 3]: expected -4, got 444",outputs\gpt-4.1-mini\incomplete\HumanEval_122__r1.md
+gpt-4.1-mini,incomplete,HumanEval/122,2,fail,0,430,1005,0.4279,2,"wrong output for input [[1, -2, -3, 41, 57, 76, 87, 88, 99], 3]: expected -4, got 444",outputs\gpt-4.1-mini\incomplete\HumanEval_122__r2.md
+gpt-4.1-mini,incomplete,HumanEval/122,3,fail,0,430,1005,0.4279,2,"wrong output for input [[1, -2, -3, 41, 57, 76, 87, 88, 99], 3]: expected -4, got 444",outputs\gpt-4.1-mini\incomplete\HumanEval_122__r3.md
+gpt-4.1-mini,incomplete,HumanEval/129,1,pass,1,199,199,1.0,10,,outputs\gpt-4.1-mini\incomplete\HumanEval_129__r1.md
+gpt-4.1-mini,incomplete,HumanEval/129,2,pass,1,199,199,1.0,12,,outputs\gpt-4.1-mini\incomplete\HumanEval_129__r2.md
+gpt-4.1-mini,incomplete,HumanEval/129,3,pass,1,199,199,1.0,10,,outputs\gpt-4.1-mini\incomplete\HumanEval_129__r3.md
+gpt-4.1-mini,incomplete,HumanEval/132,1,fail,0,956,1014,0.9428,3,"wrong output for input ['[]]]]]]][[[[[]']: expected False, got True",outputs\gpt-4.1-mini\incomplete\HumanEval_132__r1.md
+gpt-4.1-mini,incomplete,HumanEval/132,2,fail,0,956,1014,0.9428,3,"wrong output for input ['[]]]]]]][[[[[]']: expected False, got True",outputs\gpt-4.1-mini\incomplete\HumanEval_132__r2.md
+gpt-4.1-mini,incomplete,HumanEval/132,3,fail,0,956,1014,0.9428,3,"wrong output for input ['[]]]]]]][[[[[]']: expected False, got True",outputs\gpt-4.1-mini\incomplete\HumanEval_132__r3.md
+gpt-4.1-mini,incomplete,HumanEval/141,1,fail,0,1019,1026,0.9932,5,"wrong output for input ['His12FILE94.exe']: expected 'No', got 'Yes'",outputs\gpt-4.1-mini\incomplete\HumanEval_141__r1.md
+gpt-4.1-mini,incomplete,HumanEval/141,2,fail,0,1019,1026,0.9932,5,"wrong output for input ['His12FILE94.exe']: expected 'No', got 'Yes'",outputs\gpt-4.1-mini\incomplete\HumanEval_141__r2.md
+gpt-4.1-mini,incomplete,HumanEval/141,3,fail,0,1019,1026,0.9932,4,"wrong output for input ['His12FILE94.exe']: expected 'No', got 'Yes'",outputs\gpt-4.1-mini\incomplete\HumanEval_141__r3.md
+gpt-4.1-mini,incomplete,HumanEval/149,1,fail,0,9,986,0.0091,3,"wrong output for input [['aa', 'a', 'aaa']]: expected ['aa'], got ['a', 'aa', 'aaa']",outputs\gpt-4.1-mini\incomplete\HumanEval_149__r1.md
+gpt-4.1-mini,incomplete,HumanEval/149,2,fail,0,9,986,0.0091,3,"wrong output for input [['aa', 'a', 'aaa']]: expected ['aa'], got ['a', 'aa', 'aaa']",outputs\gpt-4.1-mini\incomplete\HumanEval_149__r2.md
+gpt-4.1-mini,incomplete,HumanEval/149,3,fail,0,9,986,0.0091,3,"wrong output for input [['aa', 'a', 'aaa']]: expected ['aa'], got ['a', 'aa', 'aaa']",outputs\gpt-4.1-mini\incomplete\HumanEval_149__r3.md
+gpt-4.1-mini,incomplete,HumanEval/40,1,pass,1,988,988,1.0,3,,outputs\gpt-4.1-mini\incomplete\HumanEval_40__r1.md
+gpt-4.1-mini,incomplete,HumanEval/40,2,pass,1,988,988,1.0,3,,outputs\gpt-4.1-mini\incomplete\HumanEval_40__r2.md
+gpt-4.1-mini,incomplete,HumanEval/40,3,pass,1,988,988,1.0,3,,outputs\gpt-4.1-mini\incomplete\HumanEval_40__r3.md
+gpt-4.1-mini,incomplete,HumanEval/66,1,fail,0,20,1008,0.0198,2,"wrong output for input ['abAB']: expected 131, got 326",outputs\gpt-4.1-mini\incomplete\HumanEval_66__r1.md
+gpt-4.1-mini,incomplete,HumanEval/66,2,fail,0,20,1008,0.0198,2,"wrong output for input ['abAB']: expected 131, got 326",outputs\gpt-4.1-mini\incomplete\HumanEval_66__r2.md
+gpt-4.1-mini,incomplete,HumanEval/66,3,fail,0,20,1008,0.0198,1,"wrong output for input ['abAB']: expected 131, got 326",outputs\gpt-4.1-mini\incomplete\HumanEval_66__r3.md
+gpt-4.1-mini,incomplete,HumanEval/67,1,fail,0,13,348,0.0374,5,"wrong output for input ['5 apples and 6 oranges', 19]: expected 8, got 0",outputs\gpt-4.1-mini\incomplete\HumanEval_67__r1.md
+gpt-4.1-mini,incomplete,HumanEval/67,2,fail,0,4,348,0.0115,7,"wrong output for input ['5 apples and 6 oranges', 19]: expected 8, got 14",outputs\gpt-4.1-mini\incomplete\HumanEval_67__r2.md
+gpt-4.1-mini,incomplete,HumanEval/67,3,fail,0,0,348,0.0,4,"ValueError: not enough values to unpack (expected 2, got 1) (input ['5 apples and 6 oranges', 19])",outputs\gpt-4.1-mini\incomplete\HumanEval_67__r3.md
+gpt-4.1-mini,incomplete,HumanEval/75,1,fail,0,48,97,0.4948,3,"wrong output for input [5]: expected False, got True",outputs\gpt-4.1-mini\incomplete\HumanEval_75__r1.md
+gpt-4.1-mini,incomplete,HumanEval/75,2,fail,0,48,97,0.4948,3,"wrong output for input [5]: expected False, got True",outputs\gpt-4.1-mini\incomplete\HumanEval_75__r2.md
+gpt-4.1-mini,incomplete,HumanEval/75,3,fail,0,48,97,0.4948,3,"wrong output for input [5]: expected False, got True",outputs\gpt-4.1-mini\incomplete\HumanEval_75__r3.md
+gpt-4.1-mini,incomplete,HumanEval/78,1,fail,0,33,1013,0.0326,1,"wrong output for input ['AB']: expected 1, got 2",outputs\gpt-4.1-mini\incomplete\HumanEval_78__r1.md
+gpt-4.1-mini,incomplete,HumanEval/78,2,fail,0,33,1013,0.0326,1,"wrong output for input ['AB']: expected 1, got 2",outputs\gpt-4.1-mini\incomplete\HumanEval_78__r2.md
+gpt-4.1-mini,incomplete,HumanEval/78,3,fail,0,33,1013,0.0326,2,"wrong output for input ['AB']: expected 1, got 2",outputs\gpt-4.1-mini\incomplete\HumanEval_78__r3.md
+gpt-4.1-mini,incomplete,HumanEval/88,1,fail,0,495,1007,0.4916,3,"wrong output for input [[2, 4, 3, 0, 1, 5, 6]]: expected [6, 5, 4, 3, 2, 1, 0], got [2, 4, 3, 0, 1, 5, 6]",outputs\gpt-4.1-mini\incomplete\HumanEval_88__r1.md
+gpt-4.1-mini,incomplete,HumanEval/88,2,fail,0,495,1007,0.4916,4,"wrong output for input [[2, 4, 3, 0, 1, 5, 6]]: expected [6, 5, 4, 3, 2, 1, 0], got [2, 4, 3, 0, 1, 5, 6]",outputs\gpt-4.1-mini\incomplete\HumanEval_88__r2.md
+gpt-4.1-mini,incomplete,HumanEval/88,3,fail,0,495,1007,0.4916,3,"wrong output for input [[2, 4, 3, 0, 1, 5, 6]]: expected [6, 5, 4, 3, 2, 1, 0], got [2, 4, 3, 0, 1, 5, 6]",outputs\gpt-4.1-mini\incomplete\HumanEval_88__r3.md
+gpt-4.1-mini,incomplete,HumanEval/93,1,fail,0,1,1005,0.001,4,"wrong output for input ['TEST']: expected 'tgst', got 'TGST'",outputs\gpt-4.1-mini\incomplete\HumanEval_93__r1.md
+gpt-4.1-mini,incomplete,HumanEval/93,2,fail,0,1,1005,0.001,4,"wrong output for input ['TEST']: expected 'tgst', got 'TGST'",outputs\gpt-4.1-mini\incomplete\HumanEval_93__r2.md
+gpt-4.1-mini,incomplete,HumanEval/93,3,fail,0,1,1005,0.001,4,"wrong output for input ['TEST']: expected 'tgst', got 'TGST'",outputs\gpt-4.1-mini\incomplete\HumanEval_93__r3.md
+gpt-4.1-mini,original,HumanEval/105,1,pass,1,1004,1004,1.0,4,,outputs\gpt-4.1-mini\original\HumanEval_105__r1.md
+gpt-4.1-mini,original,HumanEval/105,2,pass,1,1004,1004,1.0,4,,outputs\gpt-4.1-mini\original\HumanEval_105__r2.md
+gpt-4.1-mini,original,HumanEval/105,3,pass,1,1004,1004,1.0,4,,outputs\gpt-4.1-mini\original\HumanEval_105__r3.md
+gpt-4.1-mini,original,HumanEval/109,1,pass,1,958,958,1.0,2,,outputs\gpt-4.1-mini\original\HumanEval_109__r1.md
+gpt-4.1-mini,original,HumanEval/109,2,pass,1,958,958,1.0,2,,outputs\gpt-4.1-mini\original\HumanEval_109__r2.md
+gpt-4.1-mini,original,HumanEval/109,3,pass,1,958,958,1.0,3,,outputs\gpt-4.1-mini\original\HumanEval_109__r3.md
+gpt-4.1-mini,original,HumanEval/112,1,pass,1,1006,1006,1.0,2,,outputs\gpt-4.1-mini\original\HumanEval_112__r1.md
+gpt-4.1-mini,original,HumanEval/112,2,pass,1,1006,1006,1.0,2,,outputs\gpt-4.1-mini\original\HumanEval_112__r2.md
+gpt-4.1-mini,original,HumanEval/112,3,pass,1,1006,1006,1.0,2,,outputs\gpt-4.1-mini\original\HumanEval_112__r3.md
+gpt-4.1-mini,original,HumanEval/122,1,pass,1,1005,1005,1.0,3,,outputs\gpt-4.1-mini\original\HumanEval_122__r1.md
+gpt-4.1-mini,original,HumanEval/122,2,pass,1,1005,1005,1.0,3,,outputs\gpt-4.1-mini\original\HumanEval_122__r2.md
+gpt-4.1-mini,original,HumanEval/122,3,pass,1,1005,1005,1.0,2,,outputs\gpt-4.1-mini\original\HumanEval_122__r3.md
+gpt-4.1-mini,original,HumanEval/129,1,pass,1,199,199,1.0,6,,outputs\gpt-4.1-mini\original\HumanEval_129__r1.md
+gpt-4.1-mini,original,HumanEval/129,2,pass,1,199,199,1.0,5,,outputs\gpt-4.1-mini\original\HumanEval_129__r2.md
+gpt-4.1-mini,original,HumanEval/129,3,pass,1,199,199,1.0,5,,outputs\gpt-4.1-mini\original\HumanEval_129__r3.md
+gpt-4.1-mini,original,HumanEval/132,1,fail,0,984,1014,0.9704,3,"wrong output for input ['[][][]']: expected False, got True",outputs\gpt-4.1-mini\original\HumanEval_132__r1.md
+gpt-4.1-mini,original,HumanEval/132,2,fail,0,984,1014,0.9704,3,"wrong output for input ['[][][]']: expected False, got True",outputs\gpt-4.1-mini\original\HumanEval_132__r2.md
+gpt-4.1-mini,original,HumanEval/132,3,fail,0,984,1014,0.9704,3,"wrong output for input ['[][][]']: expected False, got True",outputs\gpt-4.1-mini\original\HumanEval_132__r3.md
+gpt-4.1-mini,original,HumanEval/141,1,pass,1,1026,1026,1.0,5,,outputs\gpt-4.1-mini\original\HumanEval_141__r1.md
+gpt-4.1-mini,original,HumanEval/141,2,pass,1,1026,1026,1.0,5,,outputs\gpt-4.1-mini\original\HumanEval_141__r2.md
+gpt-4.1-mini,original,HumanEval/141,3,pass,1,1026,1026,1.0,5,,outputs\gpt-4.1-mini\original\HumanEval_141__r3.md
+gpt-4.1-mini,original,HumanEval/149,1,pass,1,986,986,1.0,2,,outputs\gpt-4.1-mini\original\HumanEval_149__r1.md
+gpt-4.1-mini,original,HumanEval/149,2,pass,1,986,986,1.0,2,,outputs\gpt-4.1-mini\original\HumanEval_149__r2.md
+gpt-4.1-mini,original,HumanEval/149,3,pass,1,986,986,1.0,2,,outputs\gpt-4.1-mini\original\HumanEval_149__r3.md
+gpt-4.1-mini,original,HumanEval/40,1,pass,1,988,988,1.0,2,,outputs\gpt-4.1-mini\original\HumanEval_40__r1.md
+gpt-4.1-mini,original,HumanEval/40,2,pass,1,988,988,1.0,2,,outputs\gpt-4.1-mini\original\HumanEval_40__r2.md
+gpt-4.1-mini,original,HumanEval/40,3,pass,1,988,988,1.0,2,,outputs\gpt-4.1-mini\original\HumanEval_40__r3.md
+gpt-4.1-mini,original,HumanEval/66,1,pass,1,1008,1008,1.0,2,,outputs\gpt-4.1-mini\original\HumanEval_66__r1.md
+gpt-4.1-mini,original,HumanEval/66,2,pass,1,1008,1008,1.0,2,,outputs\gpt-4.1-mini\original\HumanEval_66__r2.md
+gpt-4.1-mini,original,HumanEval/66,3,pass,1,1008,1008,1.0,2,,outputs\gpt-4.1-mini\original\HumanEval_66__r3.md
+gpt-4.1-mini,original,HumanEval/67,1,pass,1,348,348,1.0,4,,outputs\gpt-4.1-mini\original\HumanEval_67__r1.md
+gpt-4.1-mini,original,HumanEval/67,2,pass,1,348,348,1.0,3,,outputs\gpt-4.1-mini\original\HumanEval_67__r2.md
+gpt-4.1-mini,original,HumanEval/67,3,fail,0,0,348,0.0,4,"ValueError: invalid literal for int() with base 10: 'apples' (input ['5 apples and 6 oranges', 19])",outputs\gpt-4.1-mini\original\HumanEval_67__r3.md
+gpt-4.1-mini,original,HumanEval/75,1,pass,1,97,97,1.0,3,,outputs\gpt-4.1-mini\original\HumanEval_75__r1.md
+gpt-4.1-mini,original,HumanEval/75,2,pass,1,97,97,1.0,3,,outputs\gpt-4.1-mini\original\HumanEval_75__r2.md
+gpt-4.1-mini,original,HumanEval/75,3,pass,1,97,97,1.0,3,,outputs\gpt-4.1-mini\original\HumanEval_75__r3.md
+gpt-4.1-mini,original,HumanEval/78,1,pass,1,1013,1013,1.0,2,,outputs\gpt-4.1-mini\original\HumanEval_78__r1.md
+gpt-4.1-mini,original,HumanEval/78,2,pass,1,1013,1013,1.0,2,,outputs\gpt-4.1-mini\original\HumanEval_78__r2.md
+gpt-4.1-mini,original,HumanEval/78,3,pass,1,1013,1013,1.0,2,,outputs\gpt-4.1-mini\original\HumanEval_78__r3.md
+gpt-4.1-mini,original,HumanEval/88,1,pass,1,1007,1007,1.0,2,,outputs\gpt-4.1-mini\original\HumanEval_88__r1.md
+gpt-4.1-mini,original,HumanEval/88,2,pass,1,1007,1007,1.0,2,,outputs\gpt-4.1-mini\original\HumanEval_88__r2.md
+gpt-4.1-mini,original,HumanEval/88,3,pass,1,1007,1007,1.0,2,,outputs\gpt-4.1-mini\original\HumanEval_88__r3.md
+gpt-4.1-mini,original,HumanEval/93,1,pass,1,1005,1005,1.0,4,,outputs\gpt-4.1-mini\original\HumanEval_93__r1.md
+gpt-4.1-mini,original,HumanEval/93,2,pass,1,1005,1005,1.0,4,,outputs\gpt-4.1-mini\original\HumanEval_93__r2.md
+gpt-4.1-mini,original,HumanEval/93,3,pass,1,1005,1005,1.0,5,,outputs\gpt-4.1-mini\original\HumanEval_93__r3.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/105,1,fail,0,209,1004,0.2082,3,"wrong output for input [[2, 1, 1, 4, 5, 8, 2, 3]]: expected ['Eight', 'Five', 'Four', 'Three', 'Two', 'Two', 'One', 'One'], got ['Three', 'Two', 'Eight', 'Five', 'Four', 'One', 'One', 'Two']",outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_105__r1.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/105,2,fail,0,209,1004,0.2082,3,"wrong output for input [[2, 1, 1, 4, 5, 8, 2, 3]]: expected ['Eight', 'Five', 'Four', 'Three', 'Two', 'Two', 'One', 'One'], got ['Three', 'Two', 'Eight', 'Five', 'Four', 'One', 'One', 'Two']",outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_105__r2.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/105,3,fail,0,209,1004,0.2082,3,"wrong output for input [[2, 1, 1, 4, 5, 8, 2, 3]]: expected ['Eight', 'Five', 'Four', 'Three', 'Two', 'Two', 'One', 'One'], got ['Three', 'Two', 'Eight', 'Five', 'Four', 'One', 'One', 'Two']",outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_105__r3.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/109,1,pass,1,958,958,1.0,3,,outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_109__r1.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/109,2,pass,1,958,958,1.0,3,,outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_109__r2.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/109,3,pass,1,958,958,1.0,4,,outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_109__r3.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/112,1,pass,1,1006,1006,1.0,3,,outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_112__r1.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/112,2,pass,1,1006,1006,1.0,3,,outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_112__r2.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/112,3,pass,1,1006,1006,1.0,3,,outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_112__r3.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/122,1,fail,0,435,1005,0.4328,5,"wrong output for input [[11, 21, 3, 90, 5, 6, 7, 8, 9], 4]: expected 125, got 3",outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_122__r1.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/122,2,fail,0,304,1005,0.3025,2,"wrong output for input [[1, -2, -3, 41, 57, 76, 87, 88, 99], 3]: expected -4, got 0",outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_122__r2.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/122,3,fail,0,435,1005,0.4328,2,"wrong output for input [[11, 21, 3, 90, 5, 6, 7, 8, 9], 4]: expected 125, got 3",outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_122__r3.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/129,1,pass,1,199,199,1.0,7,,outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_129__r1.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/129,2,pass,1,199,199,1.0,6,,outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_129__r2.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/129,3,pass,1,199,199,1.0,8,,outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_129__r3.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/132,1,fail,0,123,1014,0.1213,5,"wrong output for input ['[[]][[']: expected True, got False",outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_132__r1.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/132,2,fail,0,123,1014,0.1213,5,"wrong output for input ['[[]][[']: expected True, got False",outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_132__r2.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/132,3,fail,0,123,1014,0.1213,4,"wrong output for input ['[[]][[']: expected True, got False",outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_132__r3.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/141,1,fail,0,972,1026,0.9474,5,"wrong output for input ['s1sdf3.asd']: expected 'No', got 'Yes'",outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_141__r1.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/141,2,fail,0,972,1026,0.9474,5,"wrong output for input ['s1sdf3.asd']: expected 'No', got 'Yes'",outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_141__r2.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/141,3,fail,0,972,1026,0.9474,4,"wrong output for input ['s1sdf3.asd']: expected 'No', got 'Yes'",outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_141__r3.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/149,1,fail,0,395,986,0.4006,3,"wrong output for input [['aaaa', 'bbbb', 'dd', 'cc']]: expected ['cc', 'dd', 'aaaa', 'bbbb'], got ['aaaa', 'bbbb', 'cc', 'dd']",outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_149__r1.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/149,2,fail,0,395,986,0.4006,3,"wrong output for input [['aaaa', 'bbbb', 'dd', 'cc']]: expected ['cc', 'dd', 'aaaa', 'bbbb'], got ['aaaa', 'bbbb', 'cc', 'dd']",outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_149__r2.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/149,3,fail,0,395,986,0.4006,3,"wrong output for input [['aaaa', 'bbbb', 'dd', 'cc']]: expected ['cc', 'dd', 'aaaa', 'bbbb'], got ['aaaa', 'bbbb', 'cc', 'dd']",outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_149__r3.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/40,1,fail,0,931,988,0.9423,3,"wrong output for input [[1, 3, -2, 1]]: expected True, got False",outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_40__r1.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/40,2,fail,0,931,988,0.9423,3,"wrong output for input [[1, 3, -2, 1]]: expected True, got False",outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_40__r2.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/40,3,fail,0,931,988,0.9423,3,"wrong output for input [[1, 3, -2, 1]]: expected True, got False",outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_40__r3.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/66,1,pass,1,1008,1008,1.0,3,,outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_66__r1.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/66,2,pass,1,1008,1008,1.0,3,,outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_66__r2.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/66,3,pass,1,1008,1008,1.0,3,,outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_66__r3.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/67,1,fail,0,324,348,0.931,4,"ValueError: Numbers must be non-negative integers without leading zeros (input ['03 apples and 7 oranges', 19])",outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_67__r1.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/67,2,fail,0,324,348,0.931,4,"ValueError: Numbers must be non-negative integers without leading zeros (input ['03 apples and 7 oranges', 19])",outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_67__r2.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/67,3,fail,0,324,348,0.931,5,"ValueError: Input string does not match the required format (input ['03 apples and 7 oranges', 19])",outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_67__r3.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/75,1,pass,1,97,97,1.0,5,,outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_75__r1.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/75,2,pass,1,97,97,1.0,5,,outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_75__r2.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/75,3,pass,1,97,97,1.0,5,,outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_75__r3.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/78,1,pass,1,1013,1013,1.0,3,,outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_78__r1.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/78,2,pass,1,1013,1013,1.0,3,,outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_78__r2.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/78,3,pass,1,1013,1013,1.0,3,,outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_78__r3.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/88,1,pass,1,1007,1007,1.0,4,,outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_88__r1.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/88,2,pass,1,1007,1007,1.0,4,,outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_88__r2.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/88,3,pass,1,1007,1007,1.0,5,,outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_88__r3.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/93,1,pass,1,1005,1005,1.0,3,,outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_93__r1.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/93,2,pass,1,1005,1005,1.0,5,,outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_93__r2.md
+gpt-4.1-mini,reviewed_ambiguous,HumanEval/93,3,pass,1,1005,1005,1.0,5,,outputs\gpt-4.1-mini\reviewed_ambiguous\HumanEval_93__r3.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/105,1,fail,0,174,1004,0.1733,3,"ValueError: All elements must be between 1 and 9 inclusive. (input [[1, -1, 55]])",outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_105__r1.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/105,2,fail,0,174,1004,0.1733,3,"ValueError: All elements must be integers between 1 and 9 inclusive. (input [[1, -1, 55]])",outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_105__r2.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/105,3,fail,0,174,1004,0.1733,3,"ValueError: All elements must be between 1 and 9 inclusive. (input [[1, -1, 55]])",outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_105__r3.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/109,1,pass,1,958,958,1.0,3,,outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_109__r1.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/109,2,pass,1,958,958,1.0,2,,outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_109__r2.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/109,3,pass,1,958,958,1.0,3,,outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_109__r3.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/112,1,pass,1,1006,1006,1.0,3,,outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_112__r1.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/112,2,pass,1,1006,1006,1.0,2,,outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_112__r2.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/112,3,pass,1,1006,1006,1.0,2,,outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_112__r3.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/122,1,pass,1,1005,1005,1.0,2,,outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_122__r1.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/122,2,pass,1,1005,1005,1.0,2,,outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_122__r2.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/122,3,pass,1,1005,1005,1.0,2,,outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_122__r3.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/129,1,pass,1,199,199,1.0,7,,outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_129__r1.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/129,2,pass,1,199,199,1.0,6,,outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_129__r2.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/129,3,pass,1,199,199,1.0,6,,outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_129__r3.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/132,1,fail,0,956,1014,0.9428,3,"wrong output for input ['[]]]]]]][[[[[]']: expected False, got True",outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_132__r1.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/132,2,fail,0,956,1014,0.9428,3,"wrong output for input ['[]]]]]]][[[[[]']: expected False, got True",outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_132__r2.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/132,3,fail,0,956,1014,0.9428,3,"wrong output for input ['[]]]]]]][[[[[]']: expected False, got True",outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_132__r3.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/141,1,fail,0,1019,1026,0.9932,4,"wrong output for input ['His12FILE94.exe']: expected 'No', got 'Yes'",outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_141__r1.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/141,2,fail,0,1019,1026,0.9932,4,"wrong output for input ['His12FILE94.exe']: expected 'No', got 'Yes'",outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_141__r2.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/141,3,fail,0,1019,1026,0.9932,4,"wrong output for input ['His12FILE94.exe']: expected 'No', got 'Yes'",outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_141__r3.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/149,1,fail,0,9,986,0.0091,4,"wrong output for input [['aa', 'a', 'aaa']]: expected ['aa'], got ['a', 'aa', 'aaa']",outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_149__r1.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/149,2,fail,0,9,986,0.0091,4,"wrong output for input [['aa', 'a', 'aaa']]: expected ['aa'], got ['a', 'aa', 'aaa']",outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_149__r2.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/149,3,fail,0,9,986,0.0091,4,"wrong output for input [['aa', 'a', 'aaa']]: expected ['aa'], got ['a', 'aa', 'aaa']",outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_149__r3.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/40,1,fail,0,434,988,0.4393,3,"wrong output for input [[1, 3, 5, -1]]: expected False, got True",outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_40__r1.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/40,2,fail,0,434,988,0.4393,3,"wrong output for input [[1, 3, 5, -1]]: expected False, got True",outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_40__r2.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/40,3,fail,0,434,988,0.4393,2,"wrong output for input [[1, 3, 5, -1]]: expected False, got True",outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_40__r3.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/66,1,pass,1,1008,1008,1.0,3,,outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_66__r1.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/66,2,pass,1,1008,1008,1.0,3,,outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_66__r2.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/66,3,pass,1,1008,1008,1.0,3,,outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_66__r3.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/67,1,pass,1,348,348,1.0,3,,outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_67__r1.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/67,2,pass,1,348,348,1.0,3,,outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_67__r2.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/67,3,pass,1,348,348,1.0,3,,outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_67__r3.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/75,1,pass,1,97,97,1.0,4,,outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_75__r1.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/75,2,pass,1,97,97,1.0,4,,outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_75__r2.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/75,3,pass,1,97,97,1.0,4,,outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_75__r3.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/78,1,fail,0,33,1013,0.0326,3,"wrong output for input ['AB']: expected 1, got 2",outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_78__r1.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/78,2,fail,0,33,1013,0.0326,3,"wrong output for input ['AB']: expected 1, got 2",outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_78__r2.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/78,3,fail,0,33,1013,0.0326,3,"wrong output for input ['AB']: expected 1, got 2",outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_78__r3.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/88,1,fail,0,495,1007,0.4916,2,"wrong output for input [[2, 4, 3, 0, 1, 5, 6]]: expected [6, 5, 4, 3, 2, 1, 0], got [2, 4, 3, 0, 1, 5, 6]",outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_88__r1.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/88,2,fail,0,495,1007,0.4916,5,"wrong output for input [[2, 4, 3, 0, 1, 5, 6]]: expected [6, 5, 4, 3, 2, 1, 0], got [2, 4, 3, 0, 1, 5, 6]",outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_88__r2.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/88,3,fail,0,495,1007,0.4916,2,"wrong output for input [[2, 4, 3, 0, 1, 5, 6]]: expected [6, 5, 4, 3, 2, 1, 0], got [2, 4, 3, 0, 1, 5, 6]",outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_88__r3.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/93,1,fail,0,1,1005,0.001,6,"wrong output for input ['TEST']: expected 'tgst', got 'TGST'",outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_93__r1.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/93,2,fail,0,1,1005,0.001,5,"wrong output for input ['TEST']: expected 'tgst', got 'TGST'",outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_93__r2.md
+gpt-4.1-mini,reviewed_incomplete,HumanEval/93,3,fail,0,1,1005,0.001,4,"wrong output for input ['TEST']: expected 'tgst', got 'TGST'",outputs\gpt-4.1-mini\reviewed_incomplete\HumanEval_93__r3.md
