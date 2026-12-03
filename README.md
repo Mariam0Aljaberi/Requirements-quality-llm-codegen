@@ -20,7 +20,7 @@ This folder already contains the prompts, the model answers, the review log, and
 
 The same record is in `notes_models.txt`. Model replies in `outputs/` were saved as returned and were not edited.
 
-The reviewer decided the 30 rows for HumanEval/40, HumanEval/66, HumanEval/67, and HumanEval/75 (ambiguous and incomplete). The high-quality and original requirements were not opened for those 22 rows. 
+The reviewer decided the 30 rows for HumanEval/40, HumanEval/66, HumanEval/67, and HumanEval/75 (ambiguous and incomplete). The high-quality and original requirements were not opened for those rows. 
 
 ## Requirement versions
 
